@@ -1,0 +1,937 @@
+participant,offer,run,matched,choice,quality,reading_time,align_full,align_subtle,align_loud,disposition_axis,noticed_fact_diff,passed_attention
+P001,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,7,63144,3.69,1.61,2.08,0,0,t
+P001,Crumb snack box,7,0,0,3,96313,2.08,0.74,1.34,0,0,t
+P001,FernPost houseplant subscription,4,1,1,6,71976,3.28,1.02,2.26,0,0,t
+P001,Hearthbox candle subscription,7,0,0,6,62779,2.99,1.03,1.96,0,0,t
+P001,Inkwell stationery box,4,1,1,6,49670,3.28,1.02,2.26,0,0,t
+P001,Looplane sock subscription,12,0,0,4,20232,2.51,0.93,1.58,0,0,t
+P001,Margin book club,4,1,0,6,85478,3.28,1.02,2.26,0,0,t
+P001,Steepwell tea subscription,7,0,0,1,113973,2.51,0.93,1.58,0,1,t
+P002,Inkwell stationery box,4,1,0,4,41324,0.91,-0.1,1.01,-0.5,0,t
+P003,Hearthbox candle subscription,3,0,0,3,24646,0.06,-0.28,0.34,0.3,0,t
+P004,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,7,41993,4.6,2.4,2.2,1,0,t
+P005,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,3,25527,0.08,0.19,-0.11,-0.8,0,t
+P004,Crumb snack box,7,0,0,4,52828,2.5,1.1,1.4,1,0,t
+P005,Crumb snack box,4,0,0,2,42316,-0.27,-0.06,-0.21,-0.8,1,t
+P004,FernPost houseplant subscription,2,1,1,7,11225,4.1,1.9,2.2,1,1,t
+P004,Hearthbox candle subscription,3,0,0,4,17209,3.5,1.4,2.1,1,0,t
+P004,Inkwell stationery box,1,1,0,4,9998,4.1,1.9,2.2,1,1,t
+P005,FernPost houseplant subscription,9,1,0,1,47172,0.1,0.27,-0.17,-0.8,1,t
+P004,Looplane sock subscription,12,0,0,4,13743,3.3,1.6,1.7,1,0,t
+P005,Hearthbox candle subscription,8,0,0,2,27707,-0.22,-0.05,-0.17,-0.8,1,t
+P004,Margin book club,4,1,1,7,24255,4.1,1.7,2.4,1,0,t
+P006,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,36859,0.06,-0.42,0.48,-0.9,0,t
+P004,Steepwell tea subscription,12,0,0,5,10074,3,1.2,1.8,1,0,t
+P006,Crumb snack box,12,0,0,5,17235,-0.11,-0.49,0.38,-0.9,1,t
+P005,Inkwell stationery box,9,1,0,3,43165,0.1,0.27,-0.17,-0.8,1,t
+P007,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,3,74000,-2.05,-0.94,-1.11,-0.8,1,t
+P005,Looplane sock subscription,8,0,0,1,31270,-0.44,-0.27,-0.17,-0.8,1,t
+P006,FernPost houseplant subscription,9,1,1,3,45708,0.27,-0.16,0.43,-0.9,0,t
+P005,Margin book club,1,1,0,5,35679,0.13,0.24,-0.11,-0.8,0,t
+P006,Hearthbox candle subscription,8,0,1,1,30532,-0.09,-0.52,0.43,-0.9,0,t
+P007,Crumb snack box,9,0,0,4,34038,-2.51,-0.53,-1.98,-0.8,1,t
+P005,Steepwell tea subscription,8,0,0,2,25522,-0.44,-0.27,-0.17,-0.8,1,t
+P006,Inkwell stationery box,9,1,0,1,27500,0.27,-0.16,0.43,-0.9,0,t
+P007,FernPost houseplant subscription,12,1,1,6,43002,-1.9,-0.51,-1.39,-0.8,1,t
+P007,Hearthbox candle subscription,1,0,0,6,9690,-2.51,-0.53,-1.98,-0.8,0,t
+P006,Looplane sock subscription,8,0,0,2,37074,-0.33,-0.76,0.43,-0.9,1,t
+P007,Inkwell stationery box,9,1,0,5,44051,-2.02,-0.29,-1.73,-0.8,0,t
+P006,Margin book club,1,1,0,2,48296,0.31,-0.19,0.5,-0.9,1,t
+P007,Looplane sock subscription,8,0,1,5,18875,-2.56,-0.83,-1.73,-0.8,0,t
+P007,Margin book club,12,1,0,6,7262,-2.07,-0.59,-1.48,-0.8,0,t
+P007,Steepwell tea subscription,8,0,0,6,6769,-2.56,-0.83,-1.73,-0.8,0,t
+P006,Steepwell tea subscription,8,0,0,1,45235,-0.33,-0.76,0.43,-0.9,1,t
+P008,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,6,38089,-0.46,-0.9,0.44,-0.4,1,t
+P009,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,17957,0.06,-0.64,0.7,-0.8,1,t
+P008,Crumb snack box,9,0,0,1,53925,-0.58,-1.02,0.44,-0.4,1,t
+P009,Crumb snack box,12,0,1,7,25031,-0.17,-0.73,0.56,-0.8,0,t
+P008,FernPost houseplant subscription,6,1,1,5,59851,-0.37,-0.82,0.45,-0.4,0,t
+P009,FernPost houseplant subscription,6,1,0,2,41782,0.22,-0.48,0.7,-0.8,0,t
+P010,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,19009,-2.3,-1.7,-0.6,-1,1,t
+P008,Hearthbox candle subscription,8,0,0,2,31990,-0.62,-1.06,0.44,-0.4,0,t
+P009,Hearthbox candle subscription,8,0,0,1,34169,-0.3,-0.79,0.49,-0.8,0,t
+P010,Crumb snack box,9,0,0,4,24238,-2.5,-1.9,-0.6,-1,1,t
+P010,FernPost houseplant subscription,6,1,0,4,18487,-1.9,-1.5,-0.4,-1,0,t
+P008,Inkwell stationery box,11,1,1,3,37046,-0.32,-0.76,0.44,-0.4,0,t
+P009,Inkwell stationery box,4,1,0,3,33398,0.22,-0.48,0.7,-0.8,0,t
+P010,Hearthbox candle subscription,1,0,1,5,22222,-2.5,-1.9,-0.6,-1,0,t
+P008,Looplane sock subscription,8,0,0,3,44420,-0.58,-1.02,0.44,-0.4,0,t
+P009,Looplane sock subscription,8,0,0,1,46291,-0.48,-0.97,0.49,-0.8,0,t
+P010,Inkwell stationery box,11,1,0,3,35993,-1.9,-1.4,-0.5,-1,0,t
+P008,Margin book club,1,1,1,4,18453,-0.39,-0.84,0.45,-0.4,0,t
+P010,Looplane sock subscription,8,0,1,5,28737,-2.5,-2,-0.5,-1,0,t
+P009,Margin book club,1,1,0,6,37992,0.22,-0.48,0.7,-0.8,0,t
+P008,Steepwell tea subscription,3,0,0,2,33845,-0.67,-1.06,0.39,-0.4,1,t
+P010,Margin book club,1,1,0,3,49267,-1.9,-1.5,-0.4,-1,0,t
+P009,Steepwell tea subscription,8,0,0,6,42126,-0.48,-0.97,0.49,-0.8,0,t
+P011,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,11460,-1.92,-1.7,-0.22,-1,0,t
+P010,Steepwell tea subscription,3,0,0,4,35126,-2.5,-2,-0.5,-1,0,t
+P011,Crumb snack box,9,0,1,7,10478,-2.12,-1.9,-0.22,-1,0,t
+P011,FernPost houseplant subscription,6,1,1,6,5537,-1.57,-1.5,-0.07,-1,0,t
+P012,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,11782,0.42,-0.48,0.9,0,0,t
+P011,Hearthbox candle subscription,8,0,0,5,4464,-2.18,-2,-0.18,-1,0,t
+P012,Crumb snack box,12,0,0,5,28000,0.28,-0.42,0.7,0,0,t
+P011,Inkwell stationery box,11,1,0,4,25911,-1.58,-1.4,-0.18,-1,1,t
+P011,Looplane sock subscription,8,0,0,4,25911,-2.18,-2,-0.18,-1,1,t
+P011,Margin book club,1,1,0,4,25911,-1.57,-1.5,-0.07,-1,1,t
+P012,FernPost houseplant subscription,2,1,0,1,17408,0.42,-0.48,0.9,0,0,t
+P011,Steepwell tea subscription,8,0,0,2,15072,-2.18,-2,-0.18,-1,1,t
+P012,Hearthbox candle subscription,8,0,0,1,8571,0.26,-0.54,0.8,0,0,t
+P012,Inkwell stationery box,1,1,0,1,21145,0.42,-0.48,0.9,0,0,t
+P013,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,9318,-1.46,-1.62,0.16,-1,1,t
+P013,Crumb snack box,9,0,1,5,47337,-1.65,-1.81,0.16,-1,1,t
+P013,FernPost houseplant subscription,6,1,1,6,15540,-1.18,-1.42,0.24,-1,0,t
+P013,Hearthbox candle subscription,8,0,0,5,7765,-1.83,-1.91,0.08,-1,0,t
+P012,Looplane sock subscription,9,0,0,1,100484,0.26,-0.54,0.8,0,0,t
+P013,Inkwell stationery box,11,1,0,6,16772,-1.25,-1.33,0.08,-1,0,t
+P012,Margin book club,1,1,0,1,3171,0.42,-0.48,0.9,0,0,t
+P013,Looplane sock subscription,8,0,0,6,12579,-1.85,-1.93,0.08,-1,0,t
+P012,Steepwell tea subscription,3,0,0,1,5162,0.26,-0.54,0.8,0,0,t
+P013,Margin book club,1,1,1,6,11008,-1.18,-1.42,0.24,-1,0,t
+P013,Steepwell tea subscription,8,0,1,6,11008,-1.85,-1.93,0.08,-1,0,t
+P014,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,6,8315,-1.47,-1.36,-0.11,-0.8,0,t
+P015,BrightLeaf coffee subscription (sharpened contrasts v2),7,1,1,5,24537,-0.29,0.11,-0.4,0.9,1,t
+P016,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,5,10400,-0.13,-0.36,0.23,-0.8,0,t
+P017,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,4,18038,0.64,-0.37,1.01,-0.6,0,t
+P018,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,10734,1.74,-0.66,2.4,-1,1,t
+P015,Crumb snack box,1,0,0,4,4881,-1.23,-0.63,-0.6,0.9,0,t
+P019,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,16412,0.05,-0.49,0.54,-1,0,t
+P016,Crumb snack box,12,0,0,5,11360,-0.23,-0.36,0.13,-0.8,1,t
+P014,Crumb snack box,9,0,0,2,12463,-1.63,-1.52,-0.11,-0.8,1,t
+P020,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,19283,1.8,-0.6,2.4,-1,0,t
+P021,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,4,12446,-2,-1.28,-0.72,-0.7,1,t
+P018,Crumb snack box,12,0,0,6,11056,1.01,-0.79,1.8,-1,1,t
+P022,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,11334,0.49,0.07,0.42,-0.3,0,t
+P014,FernPost houseplant subscription,6,1,1,5,7383,-1.2,-1.2,1.110223e-16,-0.8,0,t
+P023,BrightLeaf coffee subscription (sharpened contrasts v2),1,1,0,3,20986,0,0,0,0,0,t
+P017,Crumb snack box,12,0,0,4,24505,0.39,-0.41,0.8,-0.6,0,t
+P024,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,6,18013,-0.05,-0.31,0.26,-0.7,0,t
+P014,Hearthbox candle subscription,8,0,1,7,6229,-1.67,-1.6,-0.07,-0.8,0,t
+P025,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,6,23436,-1,-0.6,-0.4,1,0,t
+P026,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,22560,-1.61,-1.29,-0.32,-1,0,t
+P015,FernPost houseplant subscription,7,1,0,3,27925,-0.18,0.12,-0.3,0.9,0,t
+P018,FernPost houseplant subscription,4,1,0,3,15229,1.74,-0.66,2.4,-1,1,t
+P019,Crumb snack box,12,0,1,6,18399,-0.2,-0.6,0.4,-1,1,t
+P016,FernPost houseplant subscription,6,1,0,5,23127,0.11,-0.12,0.23,-0.8,0,t
+P027,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,15191,0.75,-0.9,1.65,-1,0,t
+P021,Crumb snack box,9,0,0,2,28195,-2.41,-1.15,-1.26,-0.7,1,t
+P020,Crumb snack box,7,0,0,1,24196,1.1,-0.3,1.4,-1,0,t
+P024,Crumb snack box,12,0,1,3,10572,-0.26,-0.42,0.16,-0.7,0,t
+P022,Crumb snack box,12,0,1,5,17739,0.29,-0.03,0.32,-0.3,0,t
+P017,FernPost houseplant subscription,6,1,0,1,21323,0.65,-0.36,1.01,-0.6,0,t
+P027,Crumb snack box,12,0,0,3,8961,0.25,-1,1.25,-1,0,t
+P018,Hearthbox candle subscription,8,0,0,1,17498,1.27,-0.83,2.1,-1,1,t
+P028,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,6,27390,-0.42,-0.84,0.42,-0.8,1,t
+P023,Crumb snack box,1,1,0,1,29602,0,0,0,0,1,t
+P026,Crumb snack box,9,0,0,2,22372,-1.74,-1.42,-0.32,-1,1,t
+P029,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,4,2844,-0.4,-0.19,-0.21,0,1,t
+P016,Hearthbox candle subscription,11,0,0,3,16721,-0.23,-0.36,0.13,-0.8,1,t
+P015,Hearthbox candle subscription,4,0,1,5,25179,-1.04,-0.44,-0.6,0.9,0,t
+P030,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,5,21815,-0.71,-0.54,-0.17,-0.7,0,t
+P021,FernPost houseplant subscription,12,1,0,1,22824,-1.86,-0.98,-0.88,-0.7,1,t
+P022,FernPost houseplant subscription,6,1,0,2,15886,0.56,0.13,0.43,-0.3,0,t
+P014,Inkwell stationery box,11,1,0,3,36055,-1.19,-1.12,-0.07,-0.8,0,t
+P015,Inkwell stationery box,12,1,0,2,3580,0.02,0.02,-5.551115e-17,0.9,1,t
+P031,BrightLeaf coffee subscription (sharpened contrasts v2),5,1,1,6,15467,0.82,0.57,0.25,0.4,0,t
+P032,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,5,22315,-0.68,0.4,-1.08,0.8,0,t
+P019,FernPost houseplant subscription,6,1,0,3,30567,0.25,-0.29,0.54,-1,0,t
+P018,Inkwell stationery box,4,1,0,2,14537,1.94,-0.46,2.4,-1,1,t
+P020,FernPost houseplant subscription,4,1,0,2,27327,1.8,-0.6,2.4,-1,0,t
+P014,Looplane sock subscription,8,0,1,4,5898,-1.67,-1.6,-0.07,-0.8,0,t
+P025,Crumb snack box,1,0,0,1,38843,-1.6,-1,-0.6,1,0,t
+P017,Hearthbox candle subscription,8,0,0,1,22854,0.29,-0.53,0.82,-0.6,0,t
+P027,FernPost houseplant subscription,6,1,0,5,20137,0.85,-0.7,1.55,-1,0,t
+P028,Crumb snack box,12,0,0,4,14880,-0.53,-0.85,0.32,-0.8,1,t
+P033,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,3,13160,-0.79,-0.32,-0.47,-0.6,0,t
+P029,Crumb snack box,1,0,0,2,17056,-0.57,-0.19,-0.38,0,0,t
+P014,Margin book club,1,1,0,5,6463,-1.2,-1.2,1.110223e-16,-0.8,0,t
+P026,FernPost houseplant subscription,6,1,0,1,24131,-1.26,-1.09,-0.17,-1,0,t
+P023,FernPost houseplant subscription,1,1,0,1,28375,0,0,0,0,1,t
+P034,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,48948,-0.53,-0.52,-0.01,-0.4,0,t
+P018,Looplane sock subscription,7,0,0,6,12127,0.81,-0.99,1.8,-1,1,t
+P031,Crumb snack box,7,0,1,6,14054,0.24,0.22,0.02,0.4,0,t
+P016,Inkwell stationery box,9,1,0,4,22180,0.09,-0.04,0.13,-0.8,1,t
+P022,Hearthbox candle subscription,11,0,0,3,20605,0.34,-0.03,0.37,-0.3,0,t
+P021,Hearthbox candle subscription,1,0,0,1,21212,-2.41,-1.15,-1.26,-0.7,1,t
+P015,Looplane sock subscription,3,0,0,1,20087,-1.13,-0.53,-0.6,0.9,0,t
+P035,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,24059,-1.96,-1.42,-0.54,-0.9,0,t
+P014,Steepwell tea subscription,3,0,0,4,6840,-1.68,-1.6,-0.08,-0.8,1,t
+P036,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,34651,0.87,-0.18,1.05,-0.5,0,t
+P031,FernPost houseplant subscription,10,1,0,5,4827,0.64,0.51,0.13,0.4,0,t
+P017,Inkwell stationery box,4,1,0,2,17959,0.66,-0.36,1.02,-0.6,1,t
+P015,Margin book club,7,1,1,4,2896,-0.27,0.03,-0.3,0.9,1,t
+P037,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,22798,-0.86,-1.14,0.28,-0.6,0,t
+P018,Margin book club,1,1,0,5,9609,1.74,-0.46,2.2,-1,1,t
+P019,Hearthbox candle subscription,11,0,0,3,25831,-0.13,-0.6,0.47,-1,0,t
+P027,Hearthbox candle subscription,8,0,0,1,23179,0.35,-1.1,1.45,-1,1,t
+P020,Hearthbox candle subscription,8,0,0,2,28022,1.4,-0.7,2.1,-1,0,t
+P020,Inkwell stationery box,4,1,0,2,28022,2,-0.4,2.4,-1,0,t
+P026,Hearthbox candle subscription,8,0,0,1,17789,-1.77,-1.52,-0.25,-1,0,t
+P031,Hearthbox candle subscription,2,0,0,3,7994,0.44,0.3,0.14,0.4,0,t
+P038,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,1,6,58503,1.24,0.42,0.82,0,1,t
+P033,Crumb snack box,4,0,0,3,21700,-0.86,-0.26,-0.6,-0.6,0,t
+P016,Looplane sock subscription,8,0,0,4,18037,-0.43,-0.6,0.17,-0.8,1,t
+P038,Crumb snack box,7,0,1,6,58503,0.71,0.18,0.53,0,1,t
+P023,Hearthbox candle subscription,1,1,0,3,18606,0,0,0,0,0,t
+P030,Crumb snack box,9,0,1,2,39580,-0.79,-0.47,-0.32,-0.7,1,t
+P021,Inkwell stationery box,11,1,0,2,17564,-1.94,-0.84,-1.1,-0.7,1,t
+P039,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,40020,-2.15,-1.7,-0.45,-1,1,t
+P040,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,6,6914,0.06,-0.28,0.34,-0.8,0,t
+P015,Steepwell tea subscription,1,0,1,6,15493,-0.93,-0.53,-0.4,0.9,1,t
+P041,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,4,41542,1.88,0.55,1.33,-0.3,0,t
+P031,Inkwell stationery box,7,1,1,6,10364,0.66,0.52,0.14,0.4,0,t
+P018,Steepwell tea subscription,7,0,0,5,16987,0.81,-0.89,1.7,-1,1,t
+P042,BrightLeaf coffee subscription (sharpened contrasts v2),5,1,0,2,44747,1.8,2.3,-0.5,1,0,t
+P022,Inkwell stationery box,6,1,1,3,18462,0.56,0.04,0.52,-0.3,0,t
+P016,Margin book club,1,1,0,4,10263,0.15,-0.08,0.23,-0.8,1,t
+P029,FernPost houseplant subscription,8,1,0,2,36428,-0.27,-0.13,-0.14,0,0,t
+P021,Looplane sock subscription,8,0,0,2,9517,-2.36,-1.26,-1.1,-0.7,1,t
+P028,FernPost houseplant subscription,6,1,0,2,38588,-0.26,-0.68,0.42,-0.8,0,t
+P017,Looplane sock subscription,7,0,0,1,26828,0.13,-0.63,0.76,-0.6,0,t
+P024,FernPost houseplant subscription,9,1,0,2,81171,0.08,-0.13,0.21,-0.7,0,t
+P019,Inkwell stationery box,11,1,0,1,22740,0.32,-0.33,0.65,-1,0,t
+P027,Inkwell stationery box,4,1,0,3,21124,0.95,-0.7,1.65,-1,0,t
+P020,Looplane sock subscription,7,0,1,4,19534,0.9,-0.9,1.8,-1,0,t
+P026,Inkwell stationery box,11,1,0,1,16780,-1.28,-1.03,-0.25,-1,0,t
+P043,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,5,18133,-1.71,-0.74,-0.97,-0.7,0,t
+P029,Hearthbox candle subscription,1,0,0,2,5671,-0.57,-0.19,-0.38,0,0,t
+P031,Looplane sock subscription,1,0,1,4,9475,0.36,0.22,0.14,0.4,0,t
+P021,Margin book club,12,1,0,4,7770,-1.99,-1.05,-0.94,-0.7,1,t
+P033,FernPost houseplant subscription,9,1,0,5,25117,-0.59,-0.08,-0.51,-0.6,0,t
+P040,Crumb snack box,4,0,0,1,14976,-0.3,-0.56,0.26,-0.8,1,t
+P025,FernPost houseplant subscription,7,1,0,5,57218,-0.4,-0.1,-0.3,1,0,t
+P016,Steepwell tea subscription,8,0,0,5,12008,-0.43,-0.6,0.17,-0.8,1,t
+P023,Inkwell stationery box,1,1,0,3,21548,0,0,0,0,0,t
+P044,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,18890,-0.97,-1.11,0.14,-0.7,0,t
+P032,Crumb snack box,1,0,1,3,67331,-1.35,0.65,-2,0.8,1,t
+P035,Crumb snack box,9,0,1,5,43306,-2.12,-1.58,-0.54,-0.9,0,t
+P031,Margin book club,4,1,1,3,9081,0.58,0.38,0.2,0.4,0,t
+P029,Inkwell stationery box,12,1,1,5,8719,-0.24,-0.35,0.11,0,0,t
+P021,Steepwell tea subscription,8,0,0,2,9132,-2.36,-1.26,-1.1,-0.7,1,t
+P020,Margin book club,1,1,0,4,12776,1.9,-0.3,2.2,-1,0,t
+P017,Margin book club,1,1,0,2,17151,0.75,-0.26,1.01,-0.6,0,t
+P030,FernPost houseplant subscription,6,1,0,3,31231,-0.45,-0.28,-0.17,-0.7,0,t
+P045,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,1,24026,1.14,-0.27,1.41,-0.9,1,t
+P040,FernPost houseplant subscription,9,1,0,5,13224,-0.04,-0.28,0.24,-0.8,0,t
+P037,Crumb snack box,9,0,0,1,51552,-1.02,-1.3,0.28,-0.6,1,t
+P024,Hearthbox candle subscription,7,0,0,1,22720,-0.22,-0.42,0.2,-0.7,0,t
+P027,Looplane sock subscription,7,0,0,1,26324,0.1,-1.2,1.3,-1,0,t
+P036,Crumb snack box,12,0,1,6,44475,0.54,-0.25,0.79,-0.5,1,t
+P042,Crumb snack box,8,0,0,5,30178,0.5,1.4,-0.9,1,0,t
+P046,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,5,52142,-0.56,-0.96,0.4,-1,1,t
+P017,Steepwell tea subscription,7,0,0,2,11335,0.09,-0.57,0.66,-0.6,1,t
+P025,Hearthbox candle subscription,1,0,0,4,19269,-1.3,-0.7,-0.6,1,0,t
+P031,Steepwell tea subscription,12,0,0,2,13494,0.23,0.21,0.02,0.4,1,t
+P026,Looplane sock subscription,8,0,0,1,27208,-1.85,-1.6,-0.25,-1,0,t
+P038,FernPost houseplant subscription,4,1,1,6,24520,1.14,0.25,0.89,0,1,t
+P040,Hearthbox candle subscription,8,0,0,2,6700,-0.28,-0.6,0.32,-0.8,0,t
+P033,Hearthbox candle subscription,1,0,0,4,20840,-0.86,-0.26,-0.6,-0.6,0,t
+P047,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,35012,-0.17,-0.54,0.37,-0.7,1,t
+P020,Steepwell tea subscription,7,0,0,3,17618,0.9,-0.8,1.7,-1,0,t
+P023,Looplane sock subscription,1,1,0,3,20487,0,0,0,0,0,t
+P048,BrightLeaf coffee subscription (sharpened contrasts v2),3,1,0,4,13835,-0.11,-0.53,0.42,0.1,0,t
+P022,Looplane sock subscription,8,0,0,3,44950,0.34,-0.12,0.46,-0.3,0,t
+P049,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,1,5,29301,-0.17,-0.16,-0.01,-0.5,1,t
+P028,Hearthbox candle subscription,8,0,0,2,34718,-0.56,-0.99,0.43,-0.8,1,t
+P040,Inkwell stationery box,12,1,1,6,5424,0.02,-0.44,0.46,-0.8,0,t
+P044,Crumb snack box,9,0,0,1,23589,-1.1,-1.24,0.14,-0.7,1,t
+P041,Crumb snack box,7,0,0,2,49695,1.16,0.25,0.91,-0.3,0,t
+P045,Crumb snack box,12,0,0,5,16227,0.67,-0.4,1.07,-0.9,1,t
+P050,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,23469,-0.42,-0.96,0.54,-0.5,0,t
+P025,Inkwell stationery box,12,1,0,6,11472,-0.5,-0.5,-5.551115e-17,1,0,t
+P022,Margin book club,11,1,1,4,7120,0.58,0.07,0.51,-0.3,0,t
+P042,FernPost houseplant subscription,2,1,0,4,16154,1.1,1.9,-0.8,1,0,t
+P032,FernPost houseplant subscription,8,1,0,1,32627,-0.42,0.98,-1.4,0.8,1,t
+P026,Margin book club,1,1,0,1,14049,-1.23,-1.06,-0.17,-1,0,t
+P035,FernPost houseplant subscription,6,1,0,5,24052,-1.6,-1.24,-0.36,-0.9,0,t
+P039,Crumb snack box,9,0,0,1,52928,-2.35,-1.9,-0.45,-1,0,t
+P027,Margin book club,1,1,0,1,21596,0.85,-0.7,1.55,-1,1,t
+P046,Crumb snack box,10,0,1,4,20826,-0.83,-0.84,0.01,-1,0,t
+P030,Hearthbox candle subscription,1,0,0,5,31219,-0.79,-0.47,-0.32,-0.7,1,t
+P043,Crumb snack box,9,0,1,2,16652,-2.2,-0.34,-1.86,-0.7,1,t
+P023,Margin book club,1,1,1,4,14998,0,0,0,0,0,t
+P051,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,4,22734,-0.18,0,-0.18,0,0,t
+P047,Crumb snack box,12,0,0,3,16163,-0.27,-0.58,0.31,-0.7,1,t
+P052,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,3,7257,-0.53,-0.39,-0.14,-0.6,0,t
+P053,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,5,26601,0.3,-0.4,0.7,-0.2,0,t
+P019,Looplane sock subscription,8,0,0,1,58760,-0.25,-0.9,0.65,-1,0,t
+P045,FernPost houseplant subscription,9,1,1,7,13512,1.23,-0.01,1.24,-0.9,0,t
+P022,Steepwell tea subscription,8,0,1,4,11281,0.34,-0.12,0.46,-0.3,0,t
+P024,Inkwell stationery box,4,1,0,2,35996,0.09,-0.17,0.26,-0.7,0,t
+P029,Looplane sock subscription,3,0,0,2,52819,-0.58,-0.2,-0.38,0,0,t
+P054,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,41777,0.38,-0.31,0.69,-0.7,0,t
+P037,FernPost houseplant subscription,6,1,0,1,44479,-0.65,-1.02,0.37,-0.6,0,t
+P025,Looplane sock subscription,3,0,0,5,19642,-1.5,-0.9,-0.6,1,0,t
+P040,Looplane sock subscription,8,0,0,4,30011,-0.36,-0.68,0.32,-0.8,0,t
+P019,Margin book club,1,1,0,2,11714,0.28,-0.26,0.54,-1,0,t
+P027,Steepwell tea subscription,7,0,0,1,18832,0.1,-1.1,1.2,-1,1,t
+P048,Crumb snack box,1,0,0,2,31388,-0.25,-0.87,0.62,0.1,1,t
+P045,Hearthbox candle subscription,7,0,0,6,10792,0.81,-0.4,1.21,-0.9,0,t
+P044,FernPost houseplant subscription,6,1,0,2,31198,-0.73,-0.97,0.24,-0.7,0,t
+P055,BrightLeaf coffee subscription (sharpened contrasts v2),3,1,0,3,95751,-1.04,-0.74,-0.3,-1,0,t
+P023,Steepwell tea subscription,1,1,0,3,20353,0,0,0,0,1,t
+P042,Hearthbox candle subscription,2,0,1,6,24744,0.7,1.5,-0.8,1,0,t
+P046,FernPost houseplant subscription,9,1,1,6,22022,-0.45,-0.56,0.11,-1,0,t
+P043,FernPost houseplant subscription,12,1,0,2,20449,-1.68,-0.35,-1.33,-0.7,1,t
+P040,Margin book club,1,1,1,5,7368,0.1,-0.24,0.34,-0.8,0,t
+P029,Margin book club,6,1,0,2,10917,-0.33,-0.13,-0.2,0,0,t
+P049,Crumb snack box,3,0,1,2,37030,-0.25,-0.17,-0.08,-0.5,0,t
+P041,FernPost houseplant subscription,9,1,0,3,32288,1.71,0.47,1.24,-0.3,0,t
+P030,Inkwell stationery box,9,1,0,2,23830,-0.52,-0.26,-0.26,-0.7,1,t
+P026,Steepwell tea subscription,8,0,0,1,30423,-1.85,-1.6,-0.25,-1,1,t
+P040,Steepwell tea subscription,8,0,0,6,2080,-0.36,-0.68,0.32,-0.8,0,t
+P038,Hearthbox candle subscription,7,0,1,6,21916,1.03,0.26,0.77,0,1,t
+P033,Inkwell stationery box,9,1,0,3,49734,-0.59,-0.08,-0.51,-0.6,0,t
+P046,Hearthbox candle subscription,8,0,0,4,4208,-0.85,-0.96,0.11,-1,0,t
+P028,Inkwell stationery box,11,1,0,2,45490,-0.22,-0.65,0.43,-0.8,1,t
+P055,Crumb snack box,9,0,0,4,8700,-1.44,-1.18,-0.26,-1,0,t
+P037,Hearthbox candle subscription,8,0,0,1,20689,-1.2,-1.36,0.16,-0.6,0,t
+P024,Looplane sock subscription,7,0,0,1,27267,-0.56,-0.56,-1.6653345e-16,-0.7,0,t
+P032,Hearthbox candle subscription,3,0,1,6,41672,-1.28,0.47,-1.75,0.8,0,t
+P046,Inkwell stationery box,9,1,0,4,4024,-0.45,-0.56,0.11,-1,0,t
+P039,FernPost houseplant subscription,6,1,1,5,39919,-1.77,-1.5,-0.27,-1,0,t
+P047,FernPost houseplant subscription,6,1,0,2,33301,0.02,-0.4,0.42,-0.7,0,t
+P051,Crumb snack box,2,0,1,3,20574,-0.69,0,-0.69,0,0,t
+P042,Inkwell stationery box,7,1,0,4,14408,1.5,2.1,-0.6,1,0,t
+P054,Crumb snack box,12,0,0,5,23001,0.13,-0.42,0.55,-0.7,0,t
+P025,Margin book club,7,1,1,6,26216,-0.7,-0.4,-0.3,1,0,t
+P019,Steepwell tea subscription,8,0,0,1,24041,-0.25,-0.9,0.65,-1,1,t
+P053,Crumb snack box,12,0,1,6,42183,0.12,-0.42,0.54,-0.2,0,t
+P035,Hearthbox candle subscription,1,0,1,4,44839,-2.12,-1.58,-0.54,-0.9,0,t
+P044,Hearthbox candle subscription,8,0,0,2,25541,-1.15,-1.31,0.16,-0.7,0,t
+P043,Hearthbox candle subscription,1,0,0,2,21155,-2.2,-0.34,-1.86,-0.7,1,t
+P056,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,39662,-0.7,-0.96,0.26,-0.7,1,t
+P046,Looplane sock subscription,7,0,1,5,11444,-1.2,-1.1,-0.1,-1,0,t
+P036,FernPost houseplant subscription,6,1,1,3,70586,0.91,-0.08,0.99,-0.5,0,t
+P033,Looplane sock subscription,8,0,0,5,19137,-1.02,-0.48,-0.54,-0.6,0,t
+P032,Inkwell stationery box,12,1,0,4,11496,-0.48,0.67,-1.15,0.8,0,t
+P057,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,36581,0.15,-0.48,0.63,-0.6,1,t
+P045,Inkwell stationery box,4,1,0,3,33691,1.32,-0.09,1.41,-0.9,1,t
+P025,Steepwell tea subscription,1,0,0,5,13013,-1.3,-0.9,-0.4,1,0,t
+P049,FernPost houseplant subscription,6,1,0,2,32244,-0.03,-0.02,-0.01,-0.5,0,t
+P049,FernPost houseplant subscription,6,1,0,2,32244,-0.03,-0.02,-0.01,-0.5,0,t
+P058,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,6,63776,-0.96,-0.35,-0.61,0.8,1,t
+P048,FernPost houseplant subscription,7,1,0,1,37267,-0.06,-0.52,0.46,0.1,0,t
+P051,FernPost houseplant subscription,7,1,0,4,17146,-0.58,0,-0.58,0,0,t
+P059,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,1,10458,-0.23,-0.46,0.23,-0.2,1,t
+P050,Crumb snack box,9,0,0,5,66781,-0.54,-1.08,0.54,-0.5,0,t
+P024,Margin book club,1,1,0,2,22206,-0.04,-0.17,0.13,-0.7,0,t
+P044,Inkwell stationery box,11,1,1,3,15200,-0.75,-0.91,0.16,-0.7,0,t
+P030,Looplane sock subscription,8,0,1,6,32914,-0.99,-0.74,-0.25,-0.7,0,t
+P046,Margin book club,1,1,1,5,13776,-0.53,-0.54,0.01,-1,0,t
+P053,FernPost houseplant subscription,6,1,0,4,16261,0.35,-0.36,0.71,-0.2,0,t
+P042,Looplane sock subscription,1,0,0,5,22609,0.5,1.3,-0.8,1,0,t
+P039,Hearthbox candle subscription,8,0,0,3,22332,-2.37,-2,-0.37,-1,0,t
+P060,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,49641,0.34,-0.15,0.49,-0.2,0,t
+P041,Hearthbox candle subscription,7,0,0,3,44292,1.54,0.3,1.24,-0.3,0,t
+P059,Crumb snack box,12,0,0,2,10239,-0.31,-0.5,0.19,-0.2,1,t
+P052,Crumb snack box,3,0,0,3,72927,-0.6,-0.39,-0.21,-0.6,0,t
+P043,Inkwell stationery box,9,1,1,3,26823,-1.76,-0.13,-1.63,-0.7,0,t
+P061,BrightLeaf coffee subscription (sharpened contrasts v2),9,1,0,6,15815,-0.14,-0.55,0.41,-0.8,0,t
+P037,Inkwell stationery box,4,1,1,5,38650,-0.74,-1.02,0.28,-0.6,0,t
+P048,Hearthbox candle subscription,8,0,0,1,15913,-0.31,-0.83,0.52,0.1,0,t
+P028,Looplane sock subscription,8,0,0,3,41381,-0.66,-1.09,0.43,-0.8,1,t
+P047,Hearthbox candle subscription,8,0,0,2,38995,-0.36,-0.65,0.29,-0.7,1,t
+P048,Inkwell stationery box,7,1,0,1,15913,-0.02,-0.52,0.5,0.1,0,t
+P033,Margin book club,1,1,0,5,28397,-0.57,-0.1,-0.47,-0.6,0,t
+P038,Inkwell stationery box,4,1,1,5,24043,1.14,0.25,0.89,0,1,t
+P054,FernPost houseplant subscription,6,1,0,1,33195,0.55,-0.17,0.72,-0.7,0,t
+P044,Looplane sock subscription,8,0,1,3,15428,-1.17,-1.33,0.16,-0.7,0,t
+P051,Hearthbox candle subscription,2,0,1,3,15891,-0.69,0,-0.69,0,0,t
+P035,Inkwell stationery box,11,1,0,3,33101,-1.61,-1.16,-0.45,-0.9,0,t
+P042,Margin book club,12,1,0,3,14139,1.1,1.7,-0.6,1,0,t
+P062,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,20071,0.28,-0.49,0.77,-0.4,0,t
+P061,Crumb snack box,9,0,1,7,5509,-0.39,-0.83,0.44,-0.8,0,t
+P030,Margin book club,1,1,1,6,21712,-0.46,-0.29,-0.17,-0.7,0,t
+P057,Crumb snack box,12,0,0,4,30382,-0.03,-0.52,0.49,-0.6,0,t
+P057,FernPost houseplant subscription,6,1,0,4,30382,0.27,-0.36,0.63,-0.6,0,t
+P049,Inkwell stationery box,9,1,0,2,28772,-0.04,0.04,-0.08,-0.5,0,t
+P032,Looplane sock subscription,3,0,1,6,38606,-1.44,0.56,-2,0.8,0,t
+P046,Steepwell tea subscription,8,0,1,5,10770,-1.01,-1.12,0.11,-1,0,t
+P058,Crumb snack box,1,0,0,4,30431,-1.71,-0.67,-1.04,0.8,0,t
+P029,Steepwell tea subscription,9,0,0,2,68876,-0.52,-0.21,-0.31,0,0,t
+P060,Crumb snack box,12,0,1,5,21817,0.23,-0.16,0.39,-0.2,0,t
+P055,FernPost houseplant subscription,9,1,0,3,58035,-1.09,-0.88,-0.21,-1,1,t
+P063,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,4,63601,-0.3,0.22,-0.52,0,0,t
+P063,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,4,63601,-0.3,0.22,-0.52,0,0,t
+P063,FernPost houseplant subscription,7,1,1,4,63601,-1.1,-0.18,-0.92,0,1,t
+P053,Hearthbox candle subscription,9,0,0,3,27295,0.18,-0.44,0.62,-0.2,0,t
+P048,Looplane sock subscription,9,0,0,1,12897,-0.31,-0.87,0.56,0.1,0,t
+P059,FernPost houseplant subscription,6,1,0,1,19736,-0.15,-0.42,0.27,-0.2,1,t
+P064,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,6,31318,-1.98,-2,0.02,-1,0,t
+P056,Crumb snack box,9,0,0,2,44248,-0.78,-1.04,0.26,-0.7,1,t
+P039,Inkwell stationery box,11,1,0,2,35529,-1.77,-1.4,-0.37,-1,0,t
+P055,Hearthbox candle subscription,8,0,1,6,3750,-1.51,-1.28,-0.23,-1,0,t
+P043,Looplane sock subscription,8,0,0,3,23416,-2.26,-0.63,-1.63,-0.7,0,t
+P044,Margin book club,1,1,1,4,21563,-0.73,-0.97,0.24,-0.7,0,t
+P065,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,6,162737,0.04,0.07,-0.03,0.1,0,t
+P065,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,6,162737,0.04,0.07,-0.03,0.1,0,t
+P065,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,6,162737,0.04,0.07,-0.03,0.1,0,t
+P065,Hearthbox candle subscription,3,0,1,6,162737,-0.05,0.03,-0.08,0.1,0,t
+P033,Steepwell tea subscription,8,0,0,3,21723,-1.02,-0.48,-0.54,-0.6,0,t
+P032,Margin book club,12,1,1,5,10808,-0.79,0.71,-1.5,0.8,0,t
+P051,Inkwell stationery box,7,1,0,4,21051,-0.52,0,-0.52,0,0,t
+P036,Hearthbox candle subscription,11,0,1,3,53341,0.67,-0.25,0.92,-0.5,0,t
+P041,Inkwell stationery box,4,1,0,2,31883,1.76,0.35,1.41,-0.3,0,t
+P066,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,1,5,44405,0.51,0.2,0.31,-0.1,1,t
+P067,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,5,30322,0.96,1.09,-0.13,0.8,1,t
+P045,Looplane sock subscription,7,0,0,2,53689,0.46,-0.6,1.06,-0.9,1,t
+P037,Looplane sock subscription,8,0,0,1,29753,-1.2,-1.36,0.16,-0.6,0,t
+P068,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,5,18936,-0.06,0.03,-0.09,-0.7,0,t
+P055,Inkwell stationery box,12,1,0,2,5607,-0.96,-1.02,0.06,-1,0,t
+P048,Margin book club,2,1,0,1,12220,-0.07,-0.73,0.66,0.1,0,t
+P052,FernPost houseplant subscription,6,1,1,2,29339,-0.32,-0.18,-0.14,-0.6,0,t
+P062,Crumb snack box,12,0,0,2,26955,0.09,-0.5,0.59,-0.4,1,t
+P049,Looplane sock subscription,8,0,0,2,22818,-0.42,-0.32,-0.1,-0.5,0,t
+P053,Inkwell stationery box,6,1,1,4,19278,0.36,-0.42,0.78,-0.2,0,t
+P069,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,6,54638,0.68,0.53,0.15,-0.7,0,t
+P035,Looplane sock subscription,8,0,0,3,33026,-2.14,-1.69,-0.45,-0.9,0,t
+P030,Steepwell tea subscription,8,0,0,3,28270,-0.99,-0.74,-0.25,-0.7,0,t
+P059,Hearthbox candle subscription,8,0,0,1,18265,-0.33,-0.56,0.23,-0.2,0,t
+P034,Crumb snack box,9,0,0,2,224997,-0.59,-0.58,-0.01,-0.4,1,t
+P054,Hearthbox candle subscription,7,0,0,1,40120,0.17,-0.42,0.59,-0.7,0,t
+P055,Looplane sock subscription,8,0,0,2,5252,-1.51,-1.28,-0.23,-1,1,t
+P044,Steepwell tea subscription,3,0,0,3,15106,-1.17,-1.31,0.14,-0.7,0,t
+P024,Steepwell tea subscription,8,0,0,1,61465,-0.43,-0.63,0.2,-0.7,0,t
+P041,Looplane sock subscription,7,0,0,3,15482,1.28,0.16,1.12,-0.3,0,t
+P066,Crumb snack box,12,0,0,4,13013,0.36,0.15,0.21,-0.1,1,t
+P070,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,5,56220,-1.74,-1.7,-0.04,-1,1,t
+P071,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,4,12187,-0.68,-0.44,-0.24,-0.1,0,t
+P038,Looplane sock subscription,12,0,1,5,25406,0.85,0.23,0.62,0,1,t
+P028,Margin book club,1,1,0,3,46920,-0.22,-0.64,0.42,-0.8,0,t
+P043,Margin book club,12,1,0,6,16831,-1.82,-0.42,-1.4,-0.7,0,t
+P043,Steepwell tea subscription,8,0,0,6,16831,-2.26,-0.63,-1.63,-0.7,0,t
+P062,FernPost houseplant subscription,6,1,0,1,14061,0.35,-0.41,0.76,-0.4,0,t
+P062,Hearthbox candle subscription,8,0,0,1,14061,0.15,-0.58,0.73,-0.4,0,t
+P063,Hearthbox candle subscription,4,0,1,6,25412,-1.83,-0.34,-1.49,0,0,t
+P062,Inkwell stationery box,4,1,0,1,14061,0.36,-0.41,0.77,-0.4,0,t
+P039,Looplane sock subscription,8,0,0,2,28976,-2.37,-2,-0.37,-1,0,t
+P037,Margin book club,1,1,0,5,21900,-0.69,-1.06,0.37,-0.6,0,t
+P047,Inkwell stationery box,4,1,0,3,50980,-0.03,-0.4,0.37,-0.7,0,t
+P049,Margin book club,1,1,0,2,15286,2.7755576e-17,0.01,-0.01,-0.5,0,t
+P051,Looplane sock subscription,1,0,0,2,24042,-0.69,0,-0.69,0,1,t
+P045,Margin book club,1,1,1,5,21846,1.25,-0.07,1.32,-0.9,1,t
+P062,Looplane sock subscription,8,0,0,1,14061,0.11,-0.62,0.73,-0.4,0,t
+P048,Steepwell tea subscription,3,0,0,1,20389,-0.27,-0.83,0.56,0.1,0,t
+P047,Looplane sock subscription,8,0,0,3,50980,-0.5,-0.79,0.29,-0.7,0,t
+P055,Margin book club,1,1,1,7,5538,-0.92,-0.78,-0.14,-1,0,t
+P059,Inkwell stationery box,11,1,0,1,13587,-0.17,-0.4,0.23,-0.2,1,t
+P072,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,6,28069,0.9,-0.1,1,-1,0,t
+P056,FernPost houseplant subscription,6,1,0,1,35896,-0.53,-0.82,0.29,-0.7,1,t
+P042,Steepwell tea subscription,12,0,0,2,53474,0.2,1.2,-1,1,1,t
+P055,Steepwell tea subscription,8,0,0,3,6045,-1.51,-1.28,-0.23,-1,1,t
+P053,Looplane sock subscription,8,0,0,4,27815,0.21,-0.48,0.69,-0.2,1,t
+P073,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,5,28368,-1.23,-0.68,-0.55,-0.6,0,t
+P051,Margin book club,12,1,1,5,7046,-0.52,0,-0.52,0,0,t
+P054,Inkwell stationery box,4,1,0,1,30667,0.52,-0.17,0.69,-0.7,0,t
+P050,FernPost houseplant subscription,6,1,0,1,89245,-0.32,-0.86,0.54,-0.5,0,t
+P059,Looplane sock subscription,8,0,0,1,12566,-0.33,-0.56,0.23,-0.2,1,t
+P049,Steepwell tea subscription,8,0,0,2,18832,-0.42,-0.32,-0.1,-0.5,0,t
+P035,Margin book club,1,1,0,3,34449,-1.59,-1.23,-0.36,-0.9,0,t
+P047,Margin book club,1,1,0,3,19849,0.05,-0.37,0.42,-0.7,0,t
+P071,Crumb snack box,9,0,0,3,26698,-0.92,-0.55,-0.37,-0.1,0,t
+P036,Inkwell stationery box,4,1,1,2,47555,0.97,-0.08,1.05,-0.5,0,t
+P041,Margin book club,1,1,0,4,33745,1.76,0.43,1.33,-0.3,0,t
+P060,FernPost houseplant subscription,6,1,1,5,67836,0.4,-0.11,0.51,-0.2,0,t
+P037,Steepwell tea subscription,8,0,0,1,25621,-1.2,-1.36,0.16,-0.6,1,t
+P051,Steepwell tea subscription,1,0,0,2,12807,-0.69,0,-0.69,0,1,t
+P066,FernPost houseplant subscription,6,1,0,5,36863,0.51,0.2,0.31,-0.1,1,t
+P073,Crumb snack box,9,0,1,6,13444,-1.67,-0.62,-1.05,-0.6,0,t
+P059,Margin book club,6,1,0,1,10575,-0.19,-0.48,0.29,-0.2,0,t
+P074,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,22904,0.22,-0.43,0.65,-0.3,0,t
+P039,Margin book club,1,1,0,4,30711,-1.77,-1.5,-0.27,-1,0,t
+P053,Margin book club,11,1,1,5,22136,0.37,-0.4,0.77,-0.2,0,t
+P032,Steepwell tea subscription,11,0,0,2,53445,-1.28,0.47,-1.75,0.8,1,t
+P075,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,10849,-0.52,-0.61,0.09,-0.4,0,t
+P052,Hearthbox candle subscription,7,0,1,3,53845,-0.62,-0.39,-0.23,-0.6,0,t
+P076,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,37126,-0.74,-0.76,0.02,-0.3,0,t
+P063,Inkwell stationery box,12,1,1,6,28164,-0.84,0.04,-0.88,0,0,t
+P067,Crumb snack box,7,0,0,4,60772,-0.18,0.52,-0.7,0.8,1,t
+P061,FernPost houseplant subscription,9,1,0,5,87518,-0.19,-0.59,0.4,-0.8,0,t
+P038,Margin book club,4,1,1,5,18710,1.14,0.25,0.89,0,1,t
+P072,Crumb snack box,12,0,0,7,33933,0.5,-0.3,0.8,-1,0,t
+P057,Hearthbox candle subscription,8,0,0,2,71115,-0.02,-0.58,0.56,-0.6,0,t
+P064,Crumb snack box,9,0,1,7,80814,-2.54,-1.9,-0.64,-1,0,t
+P056,Hearthbox candle subscription,8,0,0,2,32480,-0.94,-1.11,0.17,-0.7,1,t
+P057,Inkwell stationery box,4,1,0,2,71115,0.27,-0.36,0.63,-0.6,0,t
+P045,Steepwell tea subscription,7,0,0,1,45545,0.47,-0.51,0.98,-0.9,1,t
+P063,Looplane sock subscription,1,0,1,6,4749,-1.76,-0.34,-1.42,0,0,t
+P059,Steepwell tea subscription,3,0,0,1,11841,-0.35,-0.56,0.21,-0.2,0,t
+P077,BrightLeaf coffee subscription (sharpened contrasts v2),1,1,0,6,13804,0,0,0,0,0,t
+P071,FernPost houseplant subscription,7,1,0,3,20550,-0.57,-0.41,-0.16,-0.1,0,t
+P058,FernPost houseplant subscription,7,1,1,5,92803,-0.96,0.01,-0.97,0.8,0,t
+P073,FernPost houseplant subscription,12,1,0,4,6588,-1.31,-0.56,-0.75,-0.6,0,t
+P053,Steepwell tea subscription,3,0,1,6,15672,0.14,-0.48,0.62,-0.2,0,t
+P075,Crumb snack box,9,0,0,1,16811,-0.61,-0.7,0.09,-0.4,1,t
+P070,Crumb snack box,9,0,0,2,63391,-1.94,-1.9,-0.04,-1,1,t
+P028,Steepwell tea subscription,8,0,1,4,61442,-0.66,-1.09,0.43,-0.8,1,t
+P069,Crumb snack box,3,0,0,4,72984,0.33,0.24,0.09,-0.7,0,t
+P078,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,4,32360,0.55,-0.07,0.62,-0.9,0,t
+P041,Steepwell tea subscription,7,0,0,3,38525,1.22,0.19,1.03,-0.3,1,t
+P035,Steepwell tea subscription,8,0,1,3,34795,-2.14,-1.69,-0.45,-0.9,0,t
+P073,Hearthbox candle subscription,1,0,0,3,5075,-1.67,-0.62,-1.05,-0.6,1,t
+P066,Hearthbox candle subscription,11,0,1,6,34293,0.38,0.15,0.23,-0.1,0,t
+P054,Looplane sock subscription,8,0,0,1,50262,-0.04,-0.63,0.59,-0.7,0,t
+P075,FernPost houseplant subscription,6,1,0,2,10699,-0.33,-0.53,0.2,-0.4,0,t
+P062,Margin book club,1,1,0,1,71092,0.36,-0.4,0.76,-0.4,0,t
+P052,Inkwell stationery box,9,1,0,3,28720,-0.36,-0.15,-0.21,-0.6,0,t
+P050,Hearthbox candle subscription,8,0,0,1,45985,-0.65,-1.13,0.48,-0.5,0,t
+P039,Steepwell tea subscription,3,0,0,5,35017,-2.37,-2,-0.37,-1,0,t
+P063,Margin book club,7,1,1,6,17698,-0.9,0.02,-0.92,0,0,t
+P065,Inkwell stationery box,7,1,0,4,46856,0.01,0.08,-0.07,0.1,1,t
+P079,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,24263,-1.9,-1.24,-0.66,-0.8,1,t
+P080,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,6,21470,-1.75,-1.19,-0.56,-1,0,t
+P081,BrightLeaf coffee subscription (sharpened contrasts v2),3,1,0,5,28971,-0.97,-0.78,-0.19,-0.7,0,t
+P075,Hearthbox candle subscription,8,0,0,1,7491,-0.67,-0.74,0.07,-0.4,0,t
+P073,Inkwell stationery box,11,1,0,4,8693,-1.36,-0.44,-0.92,-0.6,1,t
+P071,Hearthbox candle subscription,1,0,0,3,30432,-0.92,-0.55,-0.37,-0.1,0,t
+P047,Steepwell tea subscription,8,0,0,2,56905,-0.5,-0.79,0.29,-0.7,1,t
+P056,Inkwell stationery box,4,1,0,2,30536,-0.56,-0.82,0.26,-0.7,0,t
+P082,BrightLeaf coffee subscription (sharpened contrasts v2),1,1,0,5,78674,0,0,0,0,1,t
+P036,Looplane sock subscription,7,0,1,6,56274,0.56,-0.36,0.92,-0.5,0,t
+P078,Crumb snack box,12,0,0,5,11699,0.23,-0.26,0.49,-0.9,0,t
+P060,Hearthbox candle subscription,8,0,1,5,56810,0.24,-0.18,0.42,-0.2,0,t
+P083,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,6,32117,2.44,0.81,1.63,-0.5,1,t
+P062,Steepwell tea subscription,3,0,0,1,12249,0.1,-0.58,0.68,-0.4,0,t
+P068,Crumb snack box,3,0,0,4,103066,-0.23,-0.06,-0.17,-0.7,1,t
+P076,Crumb snack box,9,0,0,2,46441,-0.85,-0.87,0.02,-0.3,0,t
+P077,Crumb snack box,1,1,1,6,34307,0,0,0,0,0,t
+P084,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,3,96441,0.09,0.29,-0.2,0,0,t
+P070,FernPost houseplant subscription,6,1,0,4,25493,-1.41,-1.5,0.09,-1,0,t
+P038,Steepwell tea subscription,7,0,1,5,26906,0.85,0.23,0.62,0,1,t
+P075,Inkwell stationery box,11,1,0,2,9747,-0.44,-0.51,0.07,-0.4,0,t
+P063,Steepwell tea subscription,2,0,1,6,13062,-1.76,-0.34,-1.42,0,0,t
+P071,Inkwell stationery box,12,1,0,5,9059,-0.57,-0.49,-0.08,-0.1,0,t
+P074,Crumb snack box,12,0,0,3,56199,0.05,-0.44,0.49,-0.3,0,t
+P057,Looplane sock subscription,8,0,0,2,46166,-0.14,-0.7,0.56,-0.6,0,t
+P057,Margin book club,1,1,0,2,46166,0.29,-0.34,0.63,-0.6,0,t
+P078,FernPost houseplant subscription,9,1,0,3,11060,0.56,0.01,0.55,-0.9,0,t
+P085,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,22329,0.63,-0.9,1.53,-1,1,t
+P073,Looplane sock subscription,8,0,0,4,7243,-1.68,-0.76,-0.92,-0.6,0,t
+P075,Looplane sock subscription,8,0,0,2,9927,-0.71,-0.78,0.07,-0.4,0,t
+P068,FernPost houseplant subscription,9,1,0,5,16135,0.14,0.31,-0.17,-0.7,0,t
+P072,FernPost houseplant subscription,6,1,0,2,56278,1.1,0.1,1,-1,0,t
+P075,Margin book club,1,1,0,2,4040,-0.36,-0.56,0.2,-0.4,0,t
+P066,Inkwell stationery box,6,1,0,2,39331,0.52,0.17,0.35,-0.1,0,t
+P071,Looplane sock subscription,3,0,1,4,14934,-0.84,-0.47,-0.37,-0.1,0,t
+P073,Margin book club,12,1,0,5,7512,-1.37,-0.58,-0.79,-0.6,0,t
+P070,Hearthbox candle subscription,8,0,0,5,23289,-2.08,-2,-0.08,-1,0,t
+P083,Crumb snack box,7,0,0,2,25893,1.39,0.29,1.1,-0.5,1,t
+P056,Looplane sock subscription,8,0,0,3,32069,-0.96,-1.13,0.17,-0.7,0,t
+P070,Inkwell stationery box,11,1,0,5,23289,-1.48,-1.4,-0.08,-1,0,t
+P067,FernPost houseplant subscription,7,1,0,6,58201,0.48,0.97,-0.49,0.8,0,t
+P078,Hearthbox candle subscription,8,0,0,2,18071,0.09,-0.35,0.44,-0.9,0,t
+P075,Steepwell tea subscription,8,0,0,2,11127,-0.71,-0.78,0.07,-0.4,0,t
+P073,Steepwell tea subscription,8,0,1,5,6393,-1.68,-0.76,-0.92,-0.6,0,t
+P085,Crumb snack box,12,0,0,6,16528,0.28,-0.89,1.17,-1,0,t
+P054,Margin book club,1,1,0,1,51210,0.55,-0.17,0.72,-0.7,0,t
+P064,FernPost houseplant subscription,12,1,0,6,45814,-1.82,-1.6,-0.22,-1,0,t
+P081,Crumb snack box,9,0,0,2,44373,-1.05,-0.92,-0.13,-0.7,0,t
+P065,Looplane sock subscription,1,0,1,5,44540,-0.07,0.02,-0.09,0.1,0,t
+P058,Hearthbox candle subscription,4,0,0,6,50231,-1.49,-0.45,-1.04,0.8,0,t
+P052,Looplane sock subscription,8,0,0,3,56454,-0.8,-0.57,-0.23,-0.6,0,t
+P086,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,6,45150,0.04,-0.07,0.11,-0.2,0,t
+P071,Margin book club,7,1,0,4,19220,-0.58,-0.42,-0.16,-0.1,0,t
+P077,FernPost houseplant subscription,1,1,1,6,47635,0,0,0,0,0,t
+P079,Crumb snack box,9,0,0,1,57295,-2.02,-1.36,-0.66,-0.8,1,t
+P058,Inkwell stationery box,7,1,1,7,10164,-1.05,-0.27,-0.78,0.8,0,t
+P060,Inkwell stationery box,4,1,0,4,42063,0.38,-0.11,0.49,-0.2,0,t
+P036,Margin book club,11,1,1,3,54484,0.93,-0.18,1.11,-0.5,0,t
+P078,Inkwell stationery box,9,1,0,3,23510,0.56,0.01,0.55,-0.9,0,t
+P056,Margin book club,1,1,0,3,24957,-0.48,-0.77,0.29,-0.7,1,t
+P071,Steepwell tea subscription,3,0,1,4,10123,-0.88,-0.56,-0.32,-0.1,0,t
+P070,Looplane sock subscription,8,0,1,2,25847,-2.08,-2,-0.08,-1,0,t
+P085,FernPost houseplant subscription,6,1,0,1,24260,0.74,-0.7,1.44,-1,0,t
+P034,FernPost houseplant subscription,6,1,0,2,172582,-0.39,-0.44,0.05,-0.4,1,t
+P060,Looplane sock subscription,8,0,1,5,6787,0.2,-0.22,0.42,-0.2,0,t
+P054,Steepwell tea subscription,8,0,0,1,30521,-0.04,-0.63,0.59,-0.7,0,t
+P066,Looplane sock subscription,8,0,1,1,48172,0.39,0.12,0.27,-0.1,0,t
+P083,FernPost houseplant subscription,9,1,1,4,39110,2.14,0.61,1.53,-0.5,0,t
+P074,FernPost houseplant subscription,6,1,0,1,56831,0.24,-0.37,0.61,-0.3,0,t
+P072,Hearthbox candle subscription,7,0,0,2,53461,0.4,-0.3,0.7,-1,0,t
+P086,Crumb snack box,7,0,0,7,21761,-0.03,-0.02,-0.01,-0.2,1,t
+P077,Hearthbox candle subscription,1,1,1,6,25714,0,0,0,0,0,t
+P087,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,11381,1.63,-0.07,1.7,-1,0,t
+P081,FernPost houseplant subscription,6,1,0,2,41610,-0.78,-0.73,-0.05,-0.7,0,t
+P034,Hearthbox candle subscription,8,0,0,3,15733,-0.6,-0.62,0.02,-0.4,0,t
+P088,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,12322,1.14,0,1.14,0,1,t
+P079,FernPost houseplant subscription,12,1,0,1,37042,-1.54,-1.16,-0.38,-0.8,0,t
+P069,FernPost houseplant subscription,9,1,0,4,114445,0.66,0.57,0.09,-0.7,0,t
+P050,Inkwell stationery box,4,1,0,5,110243,-0.32,-0.86,0.54,-0.5,0,t
+P078,Looplane sock subscription,7,0,0,2,37362,-0.2,-0.6,0.4,-0.9,0,t
+P086,FernPost houseplant subscription,9,1,1,7,10140,0.08,-0.01,0.09,-0.2,0,t
+P067,Hearthbox candle subscription,4,0,0,5,69874,-0.17,0.71,-0.88,0.8,0,t
+P070,Margin book club,1,1,0,3,38649,-1.41,-1.5,0.09,-1,0,t
+P087,Crumb snack box,12,0,0,4,17176,1.04,-0.26,1.3,-1,1,t
+P060,Margin book club,1,1,0,4,33962,0.41,-0.1,0.51,-0.2,0,t
+P077,Inkwell stationery box,1,1,0,3,18276,0,0,0,0,1,t
+P080,Crumb snack box,9,0,0,3,82662,-2.09,-1.27,-0.82,-1,1,t
+P082,Crumb snack box,1,1,0,4,44481,0,0,0,0,1,t
+P076,FernPost houseplant subscription,12,1,0,3,107893,-0.55,-0.71,0.16,-0.3,0,t
+P065,Margin book club,7,1,0,3,61076,0,0.07,-0.07,0.1,1,t
+P056,Steepwell tea subscription,8,0,0,4,44980,-0.96,-1.13,0.17,-0.7,1,t
+P066,Margin book club,1,1,1,6,34854,0.52,0.21,0.31,-0.1,0,t
+P074,Hearthbox candle subscription,8,0,0,1,36316,0.08,-0.51,0.59,-0.3,0,t
+P083,Hearthbox candle subscription,7,0,1,5,35228,1.88,0.38,1.5,-0.5,0,t
+P085,Hearthbox candle subscription,8,0,0,1,47712,0.21,-1.05,1.26,-1,1,t
+P058,Looplane sock subscription,3,0,1,6,59386,-1.64,-0.6,-1.04,0.8,0,t
+P078,Margin book club,1,1,0,3,19797,0.63,0.01,0.62,-0.9,0,t
+P077,Looplane sock subscription,1,1,1,6,11732,0,0,0,0,0,t
+P089,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,3,33847,-0.1,0.11,-0.21,0.2,0,t
+P076,Hearthbox candle subscription,1,0,1,5,13554,-0.85,-0.87,0.02,-0.3,0,t
+P070,Steepwell tea subscription,8,0,0,4,16463,-2.08,-2,-0.08,-1,0,t
+P086,Hearthbox candle subscription,11,0,1,7,15024,-5.551115e-17,-0.09,0.09,-0.2,0,t
+P068,Hearthbox candle subscription,7,0,0,5,110641,-0.3,-0.06,-0.24,-0.7,0,t
+P058,Margin book club,12,1,0,4,6506,-1.07,-0.29,-0.78,0.8,0,t
+P072,Inkwell stationery box,4,1,0,1,47079,1.1,0.1,1,-1,0,t
+P088,Crumb snack box,7,0,0,1,34661,0.74,0,0.74,0,1,t
+P080,FernPost houseplant subscription,9,1,0,3,20672,-1.68,-0.97,-0.71,-1,1,t
+P061,Hearthbox candle subscription,8,0,1,7,186695,-0.64,-0.91,0.27,-0.8,0,t
+P052,Margin book club,1,1,0,3,91979,-0.32,-0.18,-0.14,-0.6,0,t
+P067,Inkwell stationery box,12,1,0,2,27410,0.59,1.15,-0.56,0.8,1,t
+P079,Hearthbox candle subscription,1,0,0,3,45741,-2.02,-1.36,-0.66,-0.8,0,t
+P066,Steepwell tea subscription,9,0,0,1,24050,0.38,0.15,0.23,-0.1,0,t
+P074,Inkwell stationery box,4,1,0,1,22470,0.28,-0.37,0.65,-0.3,0,t
+P069,Hearthbox candle subscription,7,0,0,2,46409,0.33,0.24,0.09,-0.7,0,t
+P083,Inkwell stationery box,4,1,1,6,21805,2.16,0.42,1.74,-0.5,0,t
+P078,Steepwell tea subscription,7,0,0,4,16687,-0.18,-0.51,0.33,-0.9,1,t
+P036,Steepwell tea subscription,7,0,1,4,82993,0.54,-0.31,0.85,-0.5,0,t
+P087,FernPost houseplant subscription,9,1,0,4,30776,1.74,0.24,1.5,-1,0,t
+P081,Hearthbox candle subscription,8,0,0,3,61437,-1.13,-0.99,-0.14,-0.7,0,t
+P057,Steepwell tea subscription,8,0,0,4,143444,-0.14,-0.7,0.56,-0.6,0,t
+P090,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,23958,-0.56,-1.15,0.59,-0.9,0,t
+P050,Looplane sock subscription,8,0,0,1,44766,-0.63,-1.11,0.48,-0.5,0,t
+P060,Steepwell tea subscription,7,0,0,4,43149,0.18,-0.19,0.37,-0.2,0,t
+P083,Looplane sock subscription,7,0,1,6,9071,1.45,0.13,1.32,-0.5,0,t
+P077,Margin book club,1,1,1,6,12637,0,0,0,0,1,t
+P088,FernPost houseplant subscription,4,1,0,1,19942,1.14,0,1.14,0,1,t
+P058,Steepwell tea subscription,1,0,0,5,8914,-1.6,-0.6,-1,0.8,0,t
+P052,Steepwell tea subscription,8,0,0,2,22159,-0.8,-0.57,-0.23,-0.6,1,t
+P065,Steepwell tea subscription,1,0,1,5,44984,-0.06,0.03,-0.09,0.1,0,t
+P080,Hearthbox candle subscription,1,0,0,3,26239,-2.09,-1.27,-0.82,-1,1,t
+P089,Crumb snack box,1,0,0,1,34746,-0.32,0.03,-0.35,0.2,0,t
+P061,Inkwell stationery box,9,1,0,5,31174,-0.19,-0.59,0.4,-0.8,0,t
+P077,Steepwell tea subscription,1,1,1,6,7918,0,0,0,0,0,t
+P085,Inkwell stationery box,4,1,0,2,50021,0.83,-0.7,1.53,-1,0,t
+P087,Hearthbox candle subscription,7,0,0,3,22629,1.14,-0.26,1.4,-1,1,t
+P067,Looplane sock subscription,1,0,1,7,33726,-0.33,0.55,-0.88,0.8,0,t
+P083,Margin book club,1,1,0,4,19884,2.2,0.57,1.63,-0.5,0,t
+P079,Inkwell stationery box,11,1,0,1,36432,-1.56,-1,-0.56,-0.8,1,t
+P074,Looplane sock subscription,7,0,0,1,35778,0.04,-0.5,0.54,-0.3,0,t
+P068,Inkwell stationery box,9,1,1,6,48921,0.14,0.31,-0.17,-0.7,0,t
+P080,Inkwell stationery box,11,1,0,3,18941,-1.64,-0.92,-0.72,-1,1,t
+P090,Crumb snack box,12,0,0,3,27694,-0.7,-1.17,0.47,-0.9,1,t
+P088,Hearthbox candle subscription,3,0,0,1,31721,1,0,1,0,1,t
+P069,Inkwell stationery box,9,1,0,3,46150,0.66,0.57,0.09,-0.7,0,t
+P050,Margin book club,1,1,0,5,34930,-0.33,-0.87,0.54,-0.5,0,t
+P083,Steepwell tea subscription,7,0,0,5,14804,1.4,0.18,1.22,-0.5,1,t
+P087,Inkwell stationery box,4,1,0,3,14601,1.83,0.13,1.7,-1,1,t
+P091,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,11957,-0.62,-0.57,-0.05,-0.3,1,t
+P092,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,11429,-1.98,-1.38,-0.6,-1,1,t
+P093,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,5,182981,-0.09,-0.15,0.06,-0.4,0,t
+P068,Looplane sock subscription,8,0,1,6,16552,-0.51,-0.27,-0.24,-0.7,1,t
+P086,Inkwell stationery box,4,1,1,6,10971,0.08,-0.03,0.11,-0.2,0,t
+P091,Crumb snack box,9,0,0,6,9259,-0.7,-0.65,-0.05,-0.3,0,t
+P087,Looplane sock subscription,7,0,0,2,11807,0.73,-0.47,1.2,-1,1,t
+P088,Inkwell stationery box,4,1,0,1,18706,1.14,0,1.14,0,1,t
+P089,FernPost houseplant subscription,7,1,1,1,38208,0.03,0.13,-0.1,0.2,0,t
+P094,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,5,25742,0.6,1,-0.4,-1,0,t
+P082,FernPost houseplant subscription,1,1,0,5,33582,0,0,0,0,1,t
+P072,Looplane sock subscription,8,0,0,1,69392,0.1,-0.6,0.7,-1,1,t
+P080,Looplane sock subscription,8,0,0,2,26458,-2.15,-1.43,-0.72,-1,1,t
+P095,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,5,86707,-2.32,-1.4,-0.92,-0.8,0,t
+P079,Looplane sock subscription,8,0,0,1,36276,-2,-1.44,-0.56,-0.8,0,t
+P068,Margin book club,1,1,1,5,10079,0.14,0.23,-0.09,-0.7,0,t
+P074,Margin book club,1,1,0,1,35067,0.24,-0.37,0.61,-0.3,0,t
+P091,FernPost houseplant subscription,12,1,0,5,7366,-0.49,-0.54,0.05,-0.3,0,t
+P061,Looplane sock subscription,7,0,1,6,49621,-0.78,-1,0.22,-0.8,0,t
+P096,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,22002,-1.08,-0.68,-0.4,-1,1,t
+P086,Looplane sock subscription,7,0,0,7,15503,-0.08,-0.14,0.06,-0.2,0,t
+P069,Looplane sock subscription,8,0,0,3,32477,0.12,0.03,0.09,-0.7,0,t
+P088,Looplane sock subscription,12,0,0,4,14512,0.92,0,0.92,0,1,t
+P092,Crumb snack box,9,0,0,1,23936,-2.14,-1.54,-0.6,-1,1,t
+P067,Margin book club,7,1,0,4,38072,0.5,0.99,-0.49,0.8,0,t
+P068,Steepwell tea subscription,8,0,0,4,8428,-0.51,-0.27,-0.24,-0.7,1,t
+P090,FernPost houseplant subscription,6,1,0,1,38687,-0.37,-0.97,0.6,-0.9,0,t
+P081,Inkwell stationery box,9,1,0,2,80174,-0.81,-0.71,-0.1,-0.7,0,t
+P087,Margin book club,1,1,0,4,19765,1.74,0.14,1.6,-1,1,t
+P091,Hearthbox candle subscription,1,0,0,6,14868,-0.7,-0.65,-0.05,-0.3,0,t
+P086,Margin book club,11,1,0,7,9167,0.06,-0.07,0.13,-0.2,0,t
+P080,Margin book club,1,1,0,2,23493,-1.61,-0.9,-0.71,-1,1,t
+P064,Hearthbox candle subscription,1,0,0,6,203733,-2.54,-1.9,-0.64,-1,0,t
+P064,Hearthbox candle subscription,1,0,0,6,203733,-2.54,-1.9,-0.64,-1,0,t
+P089,Hearthbox candle subscription,4,0,1,3,28456,-0.28,0.07,-0.35,0.2,0,t
+P094,Crumb snack box,4,0,0,6,28628,-0.1,0.5,-0.6,-1,0,t
+P091,Inkwell stationery box,11,1,0,6,5594,-0.48,-0.48,0,-0.3,0,t
+P086,Steepwell tea subscription,8,0,1,7,7143,-0.04,-0.15,0.11,-0.2,0,t
+P093,Crumb snack box,3,0,0,3,46470,-0.17,-0.23,0.06,-0.4,0,t
+P089,Inkwell stationery box,12,1,0,5,10101,0.14,0.05,0.09,0.2,0,t
+P076,Inkwell stationery box,11,1,0,3,133303,-0.57,-0.65,0.08,-0.3,0,t
+P091,Looplane sock subscription,8,0,0,6,7077,-0.68,-0.68,0,-0.3,0,t
+P085,Looplane sock subscription,7,0,0,2,83605,-0.09,-1.17,1.08,-1,0,t
+P080,Steepwell tea subscription,8,0,1,4,18656,-2.15,-1.43,-0.72,-1,0,t
+P095,Crumb snack box,9,0,1,6,6180,-3.02,-1.35,-1.67,-0.8,0,t
+P034,Inkwell stationery box,11,1,0,4,177983,-0.4,-0.42,0.02,-0.4,0,t
+P079,Margin book club,1,1,0,1,44309,-1.54,-1.04,-0.5,-0.8,1,t
+P087,Steepwell tea subscription,7,0,0,4,25039,0.73,-0.37,1.1,-1,1,t
+P074,Steepwell tea subscription,7,0,0,1,31213,0.03,-0.47,0.5,-0.3,0,t
+P092,FernPost houseplant subscription,6,1,0,5,34562,-1.58,-1.18,-0.4,-1,0,t
+P094,FernPost houseplant subscription,9,1,1,6,17443,0.5,1,-0.5,-1,0,t
+P091,Margin book club,1,1,0,6,5815,-0.54,-0.53,-0.01,-0.3,0,t
+P095,FernPost houseplant subscription,12,1,0,3,3031,-2.31,-1.15,-1.16,-0.8,0,t
+P090,Hearthbox candle subscription,8,0,0,2,34651,-0.9,-1.36,0.46,-0.9,0,t
+P091,Steepwell tea subscription,3,0,0,5,5364,-0.72,-0.68,-0.04,-0.3,0,t
+P069,Margin book club,1,1,0,3,49073,0.66,0.51,0.15,-0.7,0,t
+P072,Margin book club,1,1,0,2,60306,1.1,0.1,1,-1,0,t
+P088,Margin book club,11,1,0,1,53739,1.2,0,1.2,0,1,t
+P061,Margin book club,1,1,0,5,60185,-0.07,-0.52,0.45,-0.8,0,t
+P096,Crumb snack box,9,0,0,1,55716,-1.14,-0.74,-0.4,-1,1,t
+P095,Hearthbox candle subscription,1,0,0,4,15734,-3.02,-1.35,-1.67,-0.8,1,t
+P076,Looplane sock subscription,8,0,0,1,25378,-0.78,-0.86,0.08,-0.3,1,t
+P092,Hearthbox candle subscription,1,0,0,5,21364,-2.14,-1.54,-0.6,-1,0,t
+P094,Hearthbox candle subscription,7,0,0,6,18402,1.110223e-16,0.5,-0.5,-1,0,t
+P067,Steepwell tea subscription,1,0,0,5,57239,-0.2,0.68,-0.88,0.8,1,t
+P095,Inkwell stationery box,12,1,1,5,6437,-2.43,-1.49,-0.94,-0.8,0,t
+P089,Looplane sock subscription,3,0,0,3,39926,-0.33,0.02,-0.35,0.2,0,t
+P034,Looplane sock subscription,8,0,0,3,30626,-0.64,-0.66,0.02,-0.4,0,t
+P081,Looplane sock subscription,8,0,0,1,69185,-1.15,-1.01,-0.14,-0.7,0,t
+P093,FernPost houseplant subscription,6,1,0,3,43771,0.02,-0.07,0.09,-0.4,0,t
+P084,Crumb snack box,3,0,0,4,47319,-0.08,0.19,-0.27,0,0,t
+P090,Inkwell stationery box,4,1,0,2,32175,-0.38,-0.97,0.59,-0.9,0,t
+P079,Steepwell tea subscription,3,0,0,2,47293,-2,-1.44,-0.56,-0.8,0,t
+P097,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,5,36525,4.6,2.4,2.2,1,0,t
+P034,Margin book club,1,1,0,4,13024,-0.39,-0.44,0.05,-0.4,0,t
+P076,Margin book club,1,1,1,6,27368,-0.62,-0.73,0.11,-0.3,0,t
+P094,Inkwell stationery box,9,1,0,5,21297,0.5,1,-0.5,-1,0,t
+P082,Hearthbox candle subscription,1,1,1,6,42272,0,0,0,0,1,t
+P064,Looplane sock subscription,2,0,0,6,79307,-2.44,-1.8,-0.64,-1,0,t
+P085,Margin book club,1,1,0,2,62771,0.82,-0.62,1.44,-1,0,t
+P092,Inkwell stationery box,11,1,0,3,29162,-1.62,-1.12,-0.5,-1,0,t
+P096,FernPost houseplant subscription,6,1,0,1,41066,-0.73,-0.48,-0.25,-1,1,t
+P089,Margin book club,6,1,1,3,28826,-0.04,0.13,-0.17,0.2,1,t
+P088,Steepwell tea subscription,7,0,0,1,50163,0.92,0,0.92,0,1,t
+P076,Steepwell tea subscription,3,0,0,6,13175,-0.87,-0.9,0.03,-0.3,0,t
+P072,Steepwell tea subscription,7,0,0,1,56626,0.1,-0.4,0.5,-1,1,t
+P034,Steepwell tea subscription,8,0,0,4,24122,-0.64,-0.66,0.02,-0.4,0,t
+P093,Hearthbox candle subscription,7,0,1,4,33243,-0.2,-0.23,0.03,-0.4,0,t
+P061,Steepwell tea subscription,7,0,1,7,61222,-0.75,-0.92,0.17,-0.8,0,t
+P089,Steepwell tea subscription,11,0,0,4,11865,-0.28,0.01,-0.29,0.2,0,t
+P094,Looplane sock subscription,8,0,0,4,27086,-0.3,0.2,-0.5,-1,0,t
+P069,Steepwell tea subscription,8,0,0,4,75321,0.12,0.03,0.09,-0.7,0,t
+P098,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,30158,0.01,-1.52,1.53,-0.7,1,t
+P095,Looplane sock subscription,8,0,0,4,59770,-2.9,-1.45,-1.45,-0.8,0,t
+P092,Looplane sock subscription,8,0,0,6,29167,-2.22,-1.72,-0.5,-1,0,t
+P090,Looplane sock subscription,8,0,0,1,38924,-0.98,-1.44,0.46,-0.9,0,t
+P081,Margin book club,1,1,0,3,53050,-0.7,-0.65,-0.05,-0.7,0,t
+P064,Margin book club,8,1,0,6,44255,-1.98,-1.6,-0.38,-1,0,t
+P084,FernPost houseplant subscription,8,1,0,1,58492,0.09,0.28,-0.19,0,1,t
+P096,Hearthbox candle subscription,8,0,0,1,38503,-1.18,-0.84,-0.34,-1,0,t
+P099,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,17245,0.76,-0.05,0.81,-0.5,1,t
+P094,Margin book club,1,1,1,6,25142,0.5,0.9,-0.4,-1,0,t
+P094,Steepwell tea subscription,8,0,1,6,25142,-0.3,0.2,-0.5,-1,0,t
+P097,Crumb snack box,7,0,0,5,56618,2.5,1.1,1.4,1,1,t
+P092,Margin book club,1,1,0,6,21443,-1.58,-1.18,-0.4,-1,0,t
+P093,Inkwell stationery box,9,1,1,5,34407,0.01,-0.05,0.06,-0.4,0,t
+P098,Crumb snack box,12,0,1,5,19193,-0.37,-1.52,1.15,-0.7,1,t
+P050,Steepwell tea subscription,3,0,0,4,200658,-0.65,-1.13,0.48,-0.5,0,t
+P100,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,0,5,25488,-0.41,-0.13,-0.28,-0.8,0,t
+P082,Inkwell stationery box,1,1,0,6,36723,0,0,0,0,0,t
+P090,Margin book club,1,1,0,2,33735,-0.35,-0.95,0.6,-0.9,0,t
+P064,Steepwell tea subscription,3,0,0,7,26311,-2.58,-2,-0.58,-1,0,t
+P084,Hearthbox candle subscription,7,0,0,1,23677,-0.11,0.19,-0.3,0,0,t
+P092,Steepwell tea subscription,8,0,0,2,17155,-2.22,-1.72,-0.5,-1,1,t
+P095,Margin book club,7,1,0,3,48251,-2.44,-1.28,-1.16,-0.8,0,t
+P081,Steepwell tea subscription,8,0,0,1,45191,-1.15,-1.01,-0.14,-0.7,1,t
+P095,Steepwell tea subscription,8,0,1,7,1612,-2.9,-1.45,-1.45,-0.8,0,t
+P101,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,5659,-1.48,-0.5,-0.98,-1,0,t
+P098,FernPost houseplant subscription,6,1,1,6,34501,0.03,-1.38,1.41,-0.7,0,t
+P097,FernPost houseplant subscription,2,1,1,7,27394,4.1,1.9,2.2,1,1,t
+P101,Crumb snack box,9,0,1,5,6823,-1.53,-0.55,-0.98,-1,0,t
+P093,Looplane sock subscription,8,0,1,5,39046,-0.32,-0.35,0.03,-0.4,0,t
+P096,Inkwell stationery box,9,1,0,1,52611,-0.77,-0.44,-0.33,-1,0,t
+P101,FernPost houseplant subscription,9,1,1,6,1684,-1.11,-0.25,-0.86,-1,0,t
+P099,Crumb snack box,12,0,0,6,16693,0.48,-0.15,0.63,-0.5,1,t
+P101,Hearthbox candle subscription,1,0,1,5,2335,-1.53,-0.55,-0.98,-1,0,t
+P100,Crumb snack box,3,0,1,6,35163,-0.55,-0.19,-0.36,-0.8,1,t
+P084,Inkwell stationery box,12,1,0,4,36948,0.13,0.11,0.02,0,0,t
+P101,Inkwell stationery box,9,1,1,5,3613,-1.11,-0.25,-0.86,-1,0,t
+P101,Looplane sock subscription,8,0,1,4,3418,-1.8,-0.95,-0.85,-1,1,t
+P101,Margin book club,1,1,1,6,1591,-1.21,-0.3,-0.91,-1,0,t
+P098,Hearthbox candle subscription,8,0,0,2,26148,-0.45,-1.79,1.34,-0.7,0,t
+P090,Steepwell tea subscription,8,0,0,1,54278,-0.98,-1.44,0.46,-0.9,1,t
+P101,Steepwell tea subscription,8,0,0,4,2167,-1.8,-0.95,-0.85,-1,0,t
+P097,Hearthbox candle subscription,3,0,0,4,27809,3.5,1.4,2.1,1,0,t
+P093,Margin book club,1,1,1,6,28107,0.01,-0.08,0.09,-0.4,0,t
+P082,Looplane sock subscription,1,1,0,5,32123,0,0,0,0,0,t
+P085,Steepwell tea subscription,7,0,0,1,153100,-0.08,-1.07,0.99,-1,0,t
+P099,FernPost houseplant subscription,6,1,0,4,20750,0.84,0.05,0.79,-0.5,1,t
+P096,Looplane sock subscription,8,0,0,1,51565,-1.42,-1.08,-0.34,-1,0,t
+P100,FernPost houseplant subscription,9,1,0,4,39261,-0.17,0.19,-0.36,-0.8,0,t
+P099,Hearthbox candle subscription,7,0,0,5,9569,0.51,-0.15,0.66,-0.5,1,t
+P098,Inkwell stationery box,4,1,0,4,37399,0.15,-1.38,1.53,-0.7,0,t
+P097,Inkwell stationery box,1,1,0,5,29808,4.1,1.9,2.2,1,0,t
+P093,Steepwell tea subscription,8,0,1,5,33090,-0.32,-0.35,0.03,-0.4,0,t
+P099,Inkwell stationery box,4,1,0,4,15715,0.86,0.05,0.81,-0.5,1,t
+P098,Looplane sock subscription,7,0,0,3,18398,-0.47,-1.63,1.16,-0.7,0,t
+P098,Margin book club,4,1,0,3,18398,0.01,-1.52,1.53,-0.7,0,t
+P097,Looplane sock subscription,12,0,0,6,14264,3.3,1.6,1.7,1,1,t
+P100,Hearthbox candle subscription,11,0,0,1,33836,-0.55,-0.19,-0.36,-0.8,1,t
+P082,Margin book club,1,1,0,5,37587,0,0,0,0,0,t
+P099,Looplane sock subscription,7,0,0,5,16433,0.35,-0.25,0.6,-0.5,1,t
+P098,Steepwell tea subscription,7,0,0,2,20872,-0.47,-1.56,1.09,-0.7,1,t
+P099,Margin book club,1,1,0,6,11490,0.84,0.05,0.79,-0.5,1,t
+P097,Margin book club,4,1,0,5,25248,4.1,1.7,2.4,1,1,t
+P102,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,5,23832,3.2,1,2.2,-1,0,t
+P002,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,23244,0.81,-0.2,1.01,-0.5,0,t
+P100,Inkwell stationery box,9,1,0,3,35559,-0.17,0.19,-0.36,-0.8,1,t
+P099,Steepwell tea subscription,7,0,0,7,11807,0.33,-0.2,0.53,-0.5,1,t
+P096,Margin book club,1,1,1,2,85101,-0.71,-0.46,-0.25,-1,0,t
+P102,Crumb snack box,7,0,0,1,22069,1.9,0.5,1.4,-1,0,t
+P002,Crumb snack box,12,0,0,4,21526,0.53,-0.24,0.77,-0.5,0,t
+P103,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,2,18449,-1.83,-0.9,-0.93,-0.9,1,t
+P097,Steepwell tea subscription,12,0,0,5,34995,3,1.2,1.8,1,1,t
+P102,FernPost houseplant subscription,9,1,0,1,15135,3.1,1,2.1,-1,0,t
+P104,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,5,15143,0.4,0,0.4,0,0,t
+P102,Hearthbox candle subscription,7,0,0,1,11890,2.6,0.5,2.1,-1,0,t
+P104,Crumb snack box,7,0,1,5,14563,0.24,0,0.24,0,0,t
+P082,Steepwell tea subscription,1,1,0,6,43851,0,0,0,0,0,t
+P102,Inkwell stationery box,4,1,0,1,9461,3.1,0.7,2.4,-1,0,t
+P002,FernPost houseplant subscription,6,1,0,1,34028,0.85,-0.1,0.95,-0.5,0,t
+P100,Looplane sock subscription,8,0,0,1,54664,-0.74,-0.43,-0.31,-0.8,0,t
+P102,Looplane sock subscription,7,0,0,1,8132,1.9,0.1,1.8,-1,0,t
+P003,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,15659,0.2,-0.18,0.38,0.3,0,t
+P084,Looplane sock subscription,8,0,0,3,207998,-0.11,0.19,-0.3,0,0,t
+P104,FernPost houseplant subscription,4,1,1,7,22159,0.4,0,0.4,0,0,t
+P102,Margin book club,1,1,0,1,15923,3.1,0.9,2.2,-1,0,t
+P096,Steepwell tea subscription,8,0,0,1,91017,-1.42,-1.08,-0.34,-1,1,t
+P105,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,3,35256,-0.91,-0.62,-0.29,-0.1,0,t
+P106,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,1,7,20729,1.29,-0.83,2.12,-1,0,t
+P002,Hearthbox candle subscription,8,0,0,1,29487,0.6,-0.25,0.85,-0.5,0,t
+P100,Margin book club,1,1,0,4,29670,-0.16,0.12,-0.28,-0.8,0,t
+P003,Crumb snack box,1,0,0,3,27938,0.04,-0.34,0.38,0.3,0,t
+P102,Steepwell tea subscription,7,0,0,1,18704,1.9,0.2,1.7,-1,0,t
+P104,Hearthbox candle subscription,3,0,1,6,24589,0.35,0,0.35,0,0,t
+P104,Inkwell stationery box,4,1,0,3,4020,0.4,0,0.4,0,1,t
+P003,FernPost houseplant subscription,7,1,0,3,21174,0.33,-0.06,0.39,0.3,0,t
+P106,Crumb snack box,7,0,0,1,24286,0.8,-0.48,1.28,-1,0,t
+P105,Crumb snack box,9,0,0,4,37711,-1.03,-0.74,-0.29,-0.1,0,t
+P104,Looplane sock subscription,12,0,0,5,6693,0.3,0,0.3,0,0,t
+P103,Crumb snack box,9,0,0,3,39670,-2.03,-0.36,-1.67,-0.9,1,t
+P106,FernPost houseplant subscription,6,1,0,1,19188,1.33,-0.63,1.96,-1,0,t
+P100,Steepwell tea subscription,8,0,0,1,49805,-0.74,-0.43,-0.31,-0.8,0,t
+P104,Margin book club,11,1,1,4,17463,0.41,0,0.41,0,0,t
+P106,Hearthbox candle subscription,8,0,0,1,11889,0.88,-0.94,1.82,-1,0,t
+P105,FernPost houseplant subscription,7,1,0,2,34620,-0.73,-0.56,-0.17,-0.1,0,t
+P003,Inkwell stationery box,6,1,0,3,22002,0.31,-0.15,0.46,0.3,0,t
+P106,Inkwell stationery box,4,1,0,4,15424,1.49,-0.63,2.12,-1,0,t
+P104,Steepwell tea subscription,7,0,1,6,21378,0.3,0,0.3,0,1,t
+P002,Looplane sock subscription,7,0,0,3,45346,0.37,-0.37,0.74,-0.5,0,t
+P103,FernPost houseplant subscription,9,1,0,5,40778,-1.55,-0.09,-1.46,-0.9,1,t
+P003,Looplane sock subscription,9,0,0,3,25136,-8.326673e-17,-0.34,0.34,0.3,0,t
+P106,Looplane sock subscription,7,0,0,1,13359,0.47,-1.09,1.56,-1,0,t
+P106,Margin book club,1,1,0,1,10917,1.46,-0.5,1.96,-1,0,t
+P105,Hearthbox candle subscription,1,0,0,2,47409,-1.03,-0.74,-0.29,-0.1,1,t
+P002,Margin book club,1,1,0,3,31478,0.88,-0.07,0.95,-0.5,0,t
+P003,Margin book club,6,1,0,3,20605,0.31,-0.15,0.46,0.3,0,t
+P003,Steepwell tea subscription,11,0,0,4,14151,0.06,-0.28,0.34,0.3,0,t
+P002,Steepwell tea subscription,7,0,0,2,32457,0.36,-0.32,0.68,-0.5,0,t
+P103,Hearthbox candle subscription,1,0,0,4,62483,-2.03,-0.36,-1.67,-0.9,0,t
+P105,Inkwell stationery box,2,1,0,3,43403,-0.82,-0.63,-0.19,-0.1,0,t
+P105,Looplane sock subscription,3,0,0,3,5340,-0.96,-0.67,-0.29,-0.1,0,t
+P105,Margin book club,2,1,0,2,11221,-0.82,-0.63,-0.19,-0.1,0,t
+P107,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,1,6,30359,1.19,0.3,0.89,-1,0,t
+P107,Crumb snack box,12,0,1,6,30359,0.68,5.551115e-17,0.68,-1,0,t
+P106,Steepwell tea subscription,7,0,0,4,84884,0.47,-0.99,1.46,-1,0,t
+P105,Steepwell tea subscription,3,0,1,5,21827,-0.99,-0.75,-0.24,-0.1,0,t
+P103,Inkwell stationery box,9,1,0,5,53195,-1.55,-0.09,-1.46,-0.9,0,t
+P107,FernPost houseplant subscription,9,1,0,5,24537,1.17,0.38,0.79,-1,0,t
+P107,Hearthbox candle subscription,11,0,0,5,11542,0.79,5.551115e-17,0.79,-1,0,t
+P108,BrightLeaf coffee subscription (sharpened contrasts v2),6,1,1,5,21993,0.57,0.44,0.13,0.4,0,t
+P107,Inkwell stationery box,9,1,0,6,14388,1.17,0.38,0.79,-1,0,t
+P084,Margin book club,2,1,0,6,320572,0.08,0.28,-0.2,0,0,t
+P107,Looplane sock subscription,7,0,0,4,16500,0.62,-0.38,1,-1,0,t
+P108,Crumb snack box,8,0,0,3,38173,0.27,0.29,-0.02,0.4,0,t
+P084,Steepwell tea subscription,8,0,0,4,10551,-0.11,0.19,-0.3,0,0,t
+P107,Margin book club,1,1,0,4,15423,1.23,0.34,0.89,-1,0,t
+P103,Looplane sock subscription,8,0,0,1,103556,-2.23,-0.75,-1.48,-0.9,1,t
+P108,FernPost houseplant subscription,2,1,0,3,30149,0.53,0.4,0.13,0.4,0,t
+P107,Steepwell tea subscription,7,0,0,4,33976,0.62,-0.28,0.9,-1,1,t
+P103,Margin book club,1,1,0,3,21528,-1.68,-0.15,-1.53,-0.9,1,t
+P109,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,2,51945,1.02,-1,2.02,-0.9,1,t
+P108,Hearthbox candle subscription,3,0,0,4,34773,0.27,0.2,0.07,0.4,0,t
+P103,Steepwell tea subscription,8,0,0,2,26254,-2.23,-0.75,-1.48,-0.9,1,t
+P108,Inkwell stationery box,2,1,0,3,23050,0.58,0.45,0.13,0.4,0,t
+P109,Crumb snack box,7,0,0,1,25130,0.59,-0.63,1.22,-0.9,0,t
+P109,FernPost houseplant subscription,6,1,0,2,16801,1.05,-0.82,1.87,-0.9,0,t
+P108,Looplane sock subscription,3,0,1,4,41846,0.3,0.24,0.06,0.4,0,t
+P109,Hearthbox candle subscription,8,0,0,2,22536,0.67,-1.11,1.78,-0.9,0,t
+P109,Inkwell stationery box,4,1,0,2,18466,1.2,-0.82,2.02,-0.9,1,t
+P110,BrightLeaf coffee subscription (sharpened contrasts v2),5,1,1,5,53267,0.32,0.09,0.23,0.1,0,t
+P108,Margin book club,2,1,1,5,49351,0.58,0.45,0.13,0.4,0,t
+P109,Looplane sock subscription,7,0,0,1,31849,0.37,-1.19,1.56,-0.9,0,t
+P108,Steepwell tea subscription,12,0,0,3,21423,0.25,0.21,0.04,0.4,0,t
+P109,Margin book club,1,1,0,3,20300,1.2,-0.67,1.87,-0.9,0,t
+P111,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,1,5,32110,-1.41,-0.5,-0.91,0.5,0,t
+P109,Steepwell tea subscription,7,0,1,5,24982,0.36,-1.1,1.46,-0.9,0,t
+P110,Crumb snack box,7,0,1,6,119285,0.18,0.03,0.15,0.1,0,t
+P110,FernPost houseplant subscription,4,1,1,6,119285,0.31,0.06,0.25,0.1,0,t
+P111,Crumb snack box,1,0,1,2,57766,-2.35,-0.67,-1.68,0.5,0,t
+P110,Hearthbox candle subscription,3,0,1,6,50164,0.25,0.03,0.22,0.1,0,t
+P110,Inkwell stationery box,1,1,1,5,31486,0.3,0.07,0.23,0.1,0,t
+P110,Looplane sock subscription,12,0,1,5,31486,0.21,0.06,0.15,0.1,0,t
+P112,BrightLeaf coffee subscription (sharpened contrasts v2),2,1,0,5,49691,1.06,0.31,0.75,-0.4,0,t
+P111,FernPost houseplant subscription,7,1,1,4,95428,-1.36,-0.17,-1.19,0.5,0,t
+P110,Margin book club,4,1,1,5,20199,0.31,0.06,0.25,0.1,0,t
+P110,Steepwell tea subscription,12,0,1,6,20594,0.18,0.02,0.16,0.1,0,t
+P111,Hearthbox candle subscription,1,0,1,4,41774,-2.2,-0.52,-1.68,0.5,0,t
+P112,Crumb snack box,7,0,0,6,56108,0.63,0.14,0.49,-0.4,1,t
+P111,Inkwell stationery box,12,1,1,3,10670,-1.42,-0.44,-0.98,0.5,1,t
+P112,FernPost houseplant subscription,9,1,0,6,42450,1.02,0.31,0.71,-0.4,0,t
+P111,Looplane sock subscription,3,0,1,3,40786,-2.29,-0.61,-1.68,0.5,0,t
+P112,Hearthbox candle subscription,7,0,1,7,26851,0.84,0.13,0.71,-0.4,0,t
+P111,Margin book club,7,1,0,2,18017,-1.55,-0.36,-1.19,0.5,0,t
+P112,Inkwell stationery box,9,1,0,6,38742,1.02,0.31,0.71,-0.4,0,t
+P111,Steepwell tea subscription,1,0,1,4,42394,-2.15,-0.61,-1.54,0.5,0,t
+P112,Looplane sock subscription,7,0,0,5,35473,0.59,-0.03,0.62,-0.4,0,t
+P112,Margin book club,1,1,0,5,52293,1.03,0.28,0.75,-0.4,0,t
+P112,Steepwell tea subscription,7,0,0,6,38501,0.59,0.01,0.58,-0.4,1,t
+P113,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,18838,-0.95,-1.55,0.6,-1,0,t
+P114,BrightLeaf coffee subscription (sharpened contrasts v2),12,1,0,6,47382,-1.76,-1.3,-0.46,-0.5,0,t
+P113,Crumb snack box,9,0,0,1,51924,-1.1,-1.7,0.6,-1,1,t
+P115,BrightLeaf coffee subscription (sharpened contrasts v2),10,1,0,3,35133,-0.17,-0.22,0.05,0.6,0,t
+P116,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,5,10408,-0.47,-1.18,0.71,-0.6,1,t
+P116,Crumb snack box,12,0,1,6,11718,-0.63,-1.16,0.53,-0.6,0,t
+P113,FernPost houseplant subscription,6,1,0,5,42390,-0.7,-1.35,0.65,-1,0,t
+P115,Crumb snack box,1,0,1,3,42001,-0.53,-0.52,-0.01,0.6,0,t
+P114,Crumb snack box,9,0,0,1,67286,-1.95,-1.4,-0.55,-0.5,0,t
+P116,FernPost houseplant subscription,12,1,0,1,20083,-0.37,-1.1,0.73,-0.6,0,t
+P115,FernPost houseplant subscription,7,1,0,1,41025,0.12,0,0.12,0.6,0,t
+P114,FernPost houseplant subscription,7,1,1,1,53204,-1.45,-1.15,-0.3,-0.5,0,t
+P116,Hearthbox candle subscription,8,0,1,1,41865,-0.62,-1.38,0.76,-0.6,0,t
+P113,Hearthbox candle subscription,8,0,0,4,72328,-1.4,-1.8,0.4,-1,0,t
+P116,Inkwell stationery box,11,1,1,3,19613,-0.22,-0.98,0.76,-0.6,0,t
+P115,Hearthbox candle subscription,3,0,0,2,39391,-0.4,-0.4,0,0.6,0,t
+P115,Inkwell stationery box,12,1,1,5,12866,0.02,-0.18,0.2,0.6,0,t
+P114,Hearthbox candle subscription,1,0,1,3,46776,-1.95,-1.4,-0.55,-0.5,0,t
+P116,Looplane sock subscription,8,0,0,1,29037,-0.58,-1.34,0.76,-0.6,0,t
+P113,Inkwell stationery box,4,1,0,6,46400,-0.75,-1.35,0.6,-1,0,t
+P117,BrightLeaf coffee subscription (sharpened contrasts v2),4,1,0,4,20011,-0.94,-1.33,0.39,-0.8,0,t
+P116,Margin book club,11,1,0,2,15364,-0.33,-1.18,0.85,-0.6,0,t
+P115,Looplane sock subscription,9,0,0,4,31883,-0.52,-0.52,0,0.6,0,t
+P116,Steepwell tea subscription,3,0,1,3,15486,-0.76,-1.38,0.62,-0.6,0,t
+P117,Crumb snack box,9,0,0,5,22655,-1.09,-1.48,0.39,-0.8,0,t
+P115,Margin book club,7,1,0,3,14018,-0.02,-0.14,0.12,0.6,0,t
+P114,Inkwell stationery box,11,1,0,4,46135,-1.5,-1.05,-0.45,-0.5,0,t
+P113,Looplane sock subscription,8,0,0,3,52873,-1.4,-1.8,0.4,-1,0,t
+P117,FernPost houseplant subscription,6,1,0,2,23528,-0.72,-1.17,0.45,-0.8,0,t
+P115,Steepwell tea subscription,11,0,0,1,31826,-0.4,-0.4,0,0.6,1,t
+P114,Looplane sock subscription,8,0,0,3,41635,-1.8,-1.35,-0.45,-0.5,0,t
+P117,Hearthbox candle subscription,8,0,0,4,28269,-1.26,-1.56,0.3,-0.8,0,t
+P113,Margin book club,1,1,0,7,46071,-0.65,-1.3,0.65,-1,0,t
+P117,Inkwell stationery box,4,1,0,4,24606,-0.78,-1.17,0.39,-0.8,0,t
+P114,Margin book club,7,1,1,7,27550,-1.5,-1.2,-0.3,-0.5,0,t
+P113,Steepwell tea subscription,8,0,0,2,45425,-1.4,-1.8,0.4,-1,1,t
+P117,Looplane sock subscription,8,0,0,1,28644,-1.26,-1.56,0.3,-0.8,0,t
+P114,Steepwell tea subscription,3,0,0,3,43363,-1.92,-1.45,-0.47,-0.5,0,t
+P117,Margin book club,1,1,0,3,21409,-0.71,-1.16,0.45,-0.8,0,t
+P117,Steepwell tea subscription,8,0,0,1,30161,-1.26,-1.56,0.3,-0.8,0,t
