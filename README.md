@@ -1,8 +1,26 @@
-# DYNAMICS-WEB
+<p align="center">
+  <img src="assets/kronaxis-icon.svg" width="64" height="64" alt="Kronaxis">
+</p>
 
-**A measured model of the character of web content, propagated across the link graph.**
+<h1 align="center">DYNAMICS-WEB</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20981883.svg)](https://doi.org/10.5281/zenodo.20981883) &middot; Licence: CC BY 4.0
+<p align="center">
+  <strong>A measured model of the character of web content, propagated across the link graph.</strong>
+</p>
+
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.20981883">Paper (DOI)</a> &middot;
+  <a href="LICENSE">CC BY 4.0</a> &middot;
+  <a href="https://kronaxis.co.uk">Website</a> &middot;
+  <a href="https://kronaxis.co.uk/research">Research portfolio</a> &middot;
+  <a href="https://github.com/Kronaxis/kc-toolbar">Toolbar</a>
+</p>
+
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.20981883"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20981883.svg" alt="DOI"></a>
+</p>
+
+---
 
 Search measures two properties of a web page: its **authority** and its **topic**. DYNAMICS-WEB measures a third, **character**: how a page reads, across eight dimensions, with its subject and its standing held fixed. It is the content sibling to [DYNAMICS-8](https://github.com/Kronaxis/dynamics-8), our model of human disposition.
 
