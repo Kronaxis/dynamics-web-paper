@@ -23,6 +23,10 @@ Expected: the sub perceptual alignment term (align_subtle) is positive, odds rat
 - `PREREGISTRATION.md`, `PREREGISTRATION_STAGE1.md` : the pre registered protocol and hypotheses.
 - `stimuli_offer1.json`, `stimuli_offer1_sharp.json` : a sample offer's stimuli, the eight axis variants with the factual core held constant, to show how alignment is constructed.
 
+## See the measurement live
+
+This kit verifies the behavioural result. To see the underlying character measurement on any page yourself, the toolbar scores it on your own device: https://toolbar.kronaxis.com
+
 ## What is not here, and why
 
 The data collection harness, the character scoring model, and the proprietary mapping from a reader's disposition to the content that suits them are deliberately not included. The first two depend on internal infrastructure; the last is withheld as described in the paper. The released data and the fixed analysis are sufficient to verify the reported statistical result, which is the purpose of this kit.

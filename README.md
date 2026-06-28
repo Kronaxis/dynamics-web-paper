@@ -42,7 +42,8 @@ Character is not an artefact of one model. Three foundation models from three de
 
 ## See it, read it
 
-- **Toolbar** &mdash; read the character of any page on your own device: [kc-toolbar](https://github.com/Kronaxis/kc-toolbar) and the [browser extension](https://github.com/Kronaxis/kc-toolbar-extension)
+- **Toolbar** &mdash; read the character of any page on your own device, live: [toolbar.kronaxis.com](https://toolbar.kronaxis.com)
+- **Replication kit** &mdash; reproduce the conversion result from the released data and the pre registered analysis: [replication/](replication/)
 - **Blog** &mdash; [The half of your web page you cannot see is the half that sells](https://kronaxis.co.uk/blog/content-character-conversion) and [Authority is the degenerate case: what else propagates?](https://kronaxis.co.uk/blog/what-else-propagates)
 - **Sibling model** &mdash; [DYNAMICS-8](https://github.com/Kronaxis/dynamics-8), the disposition framework
 - **Research stack** &mdash; [awesome-kronaxis-research](https://github.com/Kronaxis/awesome-kronaxis-research)
