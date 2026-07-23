@@ -31,4 +31,6 @@ This kit verifies the behavioural result. To see the underlying character measur
 
 The data collection harness, the character scoring model, and the proprietary mapping from a reader's disposition to the content that suits them are deliberately not included. The first two depend on internal infrastructure; the last is withheld as described in the paper. The released data and the fixed analysis are sufficient to verify the reported statistical result, which is the purpose of this kit.
 
-Licence: CC BY 4.0.
+Licence: the analysis code (`conversion_analysis.py`) is released under the MIT Licence (see `LICENSE` in this folder); the data files and written materials are released under CC BY 4.0. Copyright 2026 Kronaxis Limited.
+
+The six character axes and the scoring rubric used in the experiment are documented in `AXES_AND_RUBRIC.md`.
